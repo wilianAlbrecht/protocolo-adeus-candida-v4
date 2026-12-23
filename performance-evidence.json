@@ -1,0 +1,1625 @@
+{
+  "date": "2026-12-05",
+  "baseline": "/tmp/webperf-20261205-original",
+  "methodology": {
+    "thirdParty": "Intercepted HTTPS, empty script fixture; no production events",
+    "compression": "local gzip; no production configuration changed",
+    "viewport": "390x844 DPR1",
+    "cpu": "CDP slowdown 6x/6x/4x/2x",
+    "observation_ms": [
+      18000,
+      10000,
+      6500,
+      5000
+    ],
+    "requests": "completed ResourceTiming entries plus main document, includes fixture and possible favicon; not in-flight requests",
+    "cache": "new browser context then same page revisited; HTML requested again (200, no validator), static max-age 3600; no inter-visit wait"
+  },
+  "encoding": {
+    "engine": "Node v22.23.2 / zlib 1.3.1-e00f703",
+    "level": 6,
+    "files": {
+      "checkout-return.js": {
+        "before": 724,
+        "after": 562
+      },
+      "checkout-touch.js": {
+        "before": 760,
+        "after": 576
+      },
+      "cupom-75.html": {
+        "before": 3394,
+        "after": 3194
+      },
+      "cupom.html": {
+        "before": 3858,
+        "after": 3558
+      },
+      "exit-popup.css": {
+        "before": 498,
+        "after": 458
+      },
+      "exit-popup.js": {
+        "before": 2961,
+        "after": 2331
+      },
+      "funnel-exit.js": {
+        "before": 1040,
+        "after": 764
+      },
+      "index.html": {
+        "before": 15732,
+        "after": 14199
+      }
+    },
+    "css": 5863,
+    "js": 4350
+  },
+  "weights": [
+    {
+      "file": "assets/images/embedded-2a0e3f23a5b5b42e.webp",
+      "before": 173230,
+      "after": 173230,
+      "gzipBefore": 173230,
+      "gzipAfter": 173230,
+      "sha256Before": "2a0e3f23a5b5b42e5671e9ab6dc205c68c9c8c62144744bd0684bebe38db4874",
+      "sha256After": "2a0e3f23a5b5b42e5671e9ab6dc205c68c9c8c62144744bd0684bebe38db4874"
+    },
+    {
+      "file": "assets/images/embedded-38393c6e9bb11c1c.webp",
+      "before": 14232,
+      "after": 13044,
+      "gzipBefore": 14232,
+      "gzipAfter": 13044,
+      "sha256Before": "38393c6e9bb11c1cc550b8280cbd3201979e5b901c708b1c8614d6fd34ccc341",
+      "sha256After": "0c8e652fe0fc5b2f2956b37e9596ab094ffef3cb60c6d9dea7b80c7974499515"
+    },
+    {
+      "file": "assets/images/embedded-43c615151c96f71e.webp",
+      "before": 219072,
+      "after": 219072,
+      "gzipBefore": 219072,
+      "gzipAfter": 219072,
+      "sha256Before": "43c615151c96f71e94e850d68915b29f86cc6f0ccc364172b9f72a45a7ac7d02",
+      "sha256After": "43c615151c96f71e94e850d68915b29f86cc6f0ccc364172b9f72a45a7ac7d02"
+    },
+    {
+      "file": "assets/images/embedded-4bb022884f1fae92.webp",
+      "before": 174878,
+      "after": 174878,
+      "gzipBefore": 174878,
+      "gzipAfter": 174878,
+      "sha256Before": "4bb022884f1fae923fa058558b1b16e41160556e427d828b51f618584d318d13",
+      "sha256After": "4bb022884f1fae923fa058558b1b16e41160556e427d828b51f618584d318d13"
+    },
+    {
+      "file": "assets/images/embedded-54495c4b29d03b80.webp",
+      "before": 34210,
+      "after": 32958,
+      "gzipBefore": 34210,
+      "gzipAfter": 32958,
+      "sha256Before": "54495c4b29d03b8064ef30ba21c764466605933dd504df2825f89709c8cf53ff",
+      "sha256After": "1335f3762fdab231e0b106e3a34933af6e42295a2550855b2f083b7b3c551c22"
+    },
+    {
+      "file": "assets/images/embedded-56b82748cbf338e1.webp",
+      "before": 66260,
+      "after": 66260,
+      "gzipBefore": 66260,
+      "gzipAfter": 66260,
+      "sha256Before": "56b82748cbf338e11ca1bd196da61ec6e263f9e14091974c8f7ea8223392ed60",
+      "sha256After": "56b82748cbf338e11ca1bd196da61ec6e263f9e14091974c8f7ea8223392ed60"
+    },
+    {
+      "file": "assets/images/embedded-620ec831f8f75c58.webp",
+      "before": 130640,
+      "after": 130640,
+      "gzipBefore": 130640,
+      "gzipAfter": 130640,
+      "sha256Before": "620ec831f8f75c58388ebf8203cb9c6cc81f726555f2b301e0199c6fe7b5d743",
+      "sha256After": "620ec831f8f75c58388ebf8203cb9c6cc81f726555f2b301e0199c6fe7b5d743"
+    },
+    {
+      "file": "assets/images/embedded-76ce04bdac952f37.webp",
+      "before": 36144,
+      "after": 36144,
+      "gzipBefore": 36144,
+      "gzipAfter": 36144,
+      "sha256Before": "76ce04bdac952f377f3b35efc96eb0a0d4851e117e591c312286d579cc738f2b",
+      "sha256After": "76ce04bdac952f377f3b35efc96eb0a0d4851e117e591c312286d579cc738f2b"
+    },
+    {
+      "file": "assets/images/embedded-8abc251e20ebb1bc.webp",
+      "before": 118140,
+      "after": 118140,
+      "gzipBefore": 118140,
+      "gzipAfter": 118140,
+      "sha256Before": "8abc251e20ebb1bc6cadd9b7223d7315a5eba2103fdd597daf94e8d173a6a064",
+      "sha256After": "8abc251e20ebb1bc6cadd9b7223d7315a5eba2103fdd597daf94e8d173a6a064"
+    },
+    {
+      "file": "assets/images/embedded-9da3fb9c4685f1b0.webp",
+      "before": 73832,
+      "after": 73832,
+      "gzipBefore": 73832,
+      "gzipAfter": 73832,
+      "sha256Before": "9da3fb9c4685f1b0f27cb1c6ad1d30daf6c8bcbc3304af1331c77630b4ee4da7",
+      "sha256After": "9da3fb9c4685f1b0f27cb1c6ad1d30daf6c8bcbc3304af1331c77630b4ee4da7"
+    },
+    {
+      "file": "assets/images/embedded-a127108612f9dddc.webp",
+      "before": 243182,
+      "after": 243182,
+      "gzipBefore": 243182,
+      "gzipAfter": 243182,
+      "sha256Before": "a127108612f9dddcbfc2dad96dba1026a20df600c519216002fe05f34116903c",
+      "sha256After": "a127108612f9dddcbfc2dad96dba1026a20df600c519216002fe05f34116903c"
+    },
+    {
+      "file": "assets/images/embedded-a14295e8efda9f40.webp",
+      "before": 37870,
+      "after": 37870,
+      "gzipBefore": 37870,
+      "gzipAfter": 37870,
+      "sha256Before": "a14295e8efda9f405600b306cde6f98f49fe789aafcda2f9d6b52a5ae7f132bb",
+      "sha256After": "a14295e8efda9f405600b306cde6f98f49fe789aafcda2f9d6b52a5ae7f132bb"
+    },
+    {
+      "file": "assets/images/embedded-a30709af5837d5ab.webp",
+      "before": 12620,
+      "after": 11432,
+      "gzipBefore": 12620,
+      "gzipAfter": 11432,
+      "sha256Before": "a30709af5837d5ab40de5a7decbbad9c1b8f9c9c2c202bac6a1ed840c140bdd9",
+      "sha256After": "5ae99f0c4617a7674e23325ddaeff68b6c0c2d0219f6b0595c829b2317a32c7b"
+    },
+    {
+      "file": "assets/images/embedded-b51e3d45584d718a.webp",
+      "before": 88710,
+      "after": 88710,
+      "gzipBefore": 88710,
+      "gzipAfter": 88710,
+      "sha256Before": "b51e3d45584d718af8bf9182c37214cd76ca472068c6f10097cf46d0540ae667",
+      "sha256After": "b51e3d45584d718af8bf9182c37214cd76ca472068c6f10097cf46d0540ae667"
+    },
+    {
+      "file": "assets/images/embedded-b7d44bfef2667c8d.webp",
+      "before": 68504,
+      "after": 68504,
+      "gzipBefore": 68504,
+      "gzipAfter": 68504,
+      "sha256Before": "b7d44bfef2667c8dac07fa47c7620ecbb8c9ad5a4d5bce209af583a5f22ab230",
+      "sha256After": "b7d44bfef2667c8dac07fa47c7620ecbb8c9ad5a4d5bce209af583a5f22ab230"
+    },
+    {
+      "file": "assets/images/embedded-d1e0a411cf1c750e.webp",
+      "before": 26238,
+      "after": 24968,
+      "gzipBefore": 26238,
+      "gzipAfter": 24968,
+      "sha256Before": "d1e0a411cf1c750ed11632752e27b7982c9209e5507525905f3dec05e1ae97e3",
+      "sha256After": "8cca2f6b17a943a137380c8ef459dd591766a9d80135a864bc7e085deb87cc66"
+    },
+    {
+      "file": "assets/images/embedded-e1a2a4cfb243e5a4.webp",
+      "before": 36268,
+      "after": 35010,
+      "gzipBefore": 36268,
+      "gzipAfter": 35010,
+      "sha256Before": "e1a2a4cfb243e5a490040445c54bc958b7f49aa73a084ca0dbc926ddb4e74e31",
+      "sha256After": "42cdc15d0104e319ad7317f1e703bd27dd9b111a49cf5560611f31887b43fa87"
+    },
+    {
+      "file": "assets/images/embedded-e2abbbbd951835f0.webp",
+      "before": 27000,
+      "after": 27000,
+      "gzipBefore": 27000,
+      "gzipAfter": 27000,
+      "sha256Before": "e2abbbbd951835f04e987ab9ee09a0920c21f87e27615273b9e60fbc53a347aa",
+      "sha256After": "e2abbbbd951835f04e987ab9ee09a0920c21f87e27615273b9e60fbc53a347aa"
+    },
+    {
+      "file": "assets/images/embedded-f2ec490051e06682.webp",
+      "before": 113860,
+      "after": 113860,
+      "gzipBefore": 113860,
+      "gzipAfter": 113860,
+      "sha256Before": "f2ec490051e06682c7c42698c1eff066b6323cc4b573e08a07ee31cff77c61ff",
+      "sha256After": "f2ec490051e06682c7c42698c1eff066b6323cc4b573e08a07ee31cff77c61ff"
+    },
+    {
+      "file": "assets/images/embedded-f50f61018d07579e.webp",
+      "before": 55522,
+      "after": 55522,
+      "gzipBefore": 55522,
+      "gzipAfter": 55522,
+      "sha256Before": "f50f61018d07579e1f480394c04d6e92d63ca3744cb83fd03b9f0620900997c5",
+      "sha256After": "f50f61018d07579e1f480394c04d6e92d63ca3744cb83fd03b9f0620900997c5"
+    },
+    {
+      "file": "assets/images/hero-comparativo-v1.webp",
+      "before": 43476,
+      "after": 43476,
+      "gzipBefore": 43476,
+      "gzipAfter": 43476,
+      "sha256Before": "5075cd87c8420bce43dc761758cf2e439ff9901d1b8ca147894d04b0322eead8",
+      "sha256After": "5075cd87c8420bce43dc761758cf2e439ff9901d1b8ca147894d04b0322eead8"
+    },
+    {
+      "file": "checkout-return.js",
+      "before": 1620,
+      "after": 1232,
+      "gzipBefore": 724,
+      "gzipAfter": 562,
+      "sha256Before": "69c27bc90ad7b443e1374bdfad388f347d97222dd4d4cf5533227c71fe4681ab",
+      "sha256After": "9b280b3beb5926288db19293077f6b7cc83a7c934fed690d67d00813ad8a9d48"
+    },
+    {
+      "file": "checkout-touch.js",
+      "before": 1866,
+      "after": 1367,
+      "gzipBefore": 760,
+      "gzipAfter": 576,
+      "sha256Before": "e5f2805534608fd241d33b661d7c05647dad30128fc5de21a51273040847489c",
+      "sha256After": "9027b0aaff330160b08757ea5cb59d6ed5da5135b0696fa376e3c56567cf55dd"
+    },
+    {
+      "file": "cupom-75.html",
+      "before": 10294,
+      "after": 8430,
+      "gzipBefore": 3394,
+      "gzipAfter": 3194,
+      "sha256Before": "17f9b36d4a4d0f8041c32c76658a65107afdd6465f0b33221899703da8f3d640",
+      "sha256After": "6e15ce61e2d525bbd29820b2d4f0e83127595f0992aff19aa5f34a3b0dba566b"
+    },
+    {
+      "file": "cupom.html",
+      "before": 11971,
+      "after": 9640,
+      "gzipBefore": 3858,
+      "gzipAfter": 3558,
+      "sha256Before": "01d40bad2c0a0e0902f1c06f0183114d8763131cb29bfc2b1832e846179eb12c",
+      "sha256After": "3d7a0237fa026bcd1ca3e46b1a99005984e6871b951b8851af155ac9305fb9f8"
+    },
+    {
+      "file": "exit-popup.css",
+      "before": 1042,
+      "after": 906,
+      "gzipBefore": 498,
+      "gzipAfter": 458,
+      "sha256Before": "c3d8a4bf45d7f237e1ecfb670f78c5141d7950d80af906140b3124bed5699e2b",
+      "sha256After": "ab3b92cd1af8890fe099edca75dc904553c0ec687d41b958b984c988537a0478"
+    },
+    {
+      "file": "exit-popup.js",
+      "before": 8861,
+      "after": 6668,
+      "gzipBefore": 2961,
+      "gzipAfter": 2331,
+      "sha256Before": "0c80ef60f8935cac8f2aacb220ed2b1420eb53c3fd708135331fe0c38c9584bd",
+      "sha256After": "37772c458aa4a817186dcb46c1c953760fc41e594f314300906cc1dcafbb89ec"
+    },
+    {
+      "file": "funnel-exit.js",
+      "before": 2558,
+      "after": 1794,
+      "gzipBefore": 1040,
+      "gzipAfter": 764,
+      "sha256Before": "65a2bf6a748b5b6cccb4ef1abf8f296a54d1b5fc22a44ba60f08abc75d6cec73",
+      "sha256After": "ece1209dd0b4825bdf12a13bbeb385d8c34fc5a2aa8192b4e482b317ddac703a"
+    },
+    {
+      "file": "index.html",
+      "before": 72433,
+      "after": 56232,
+      "gzipBefore": 15732,
+      "gzipAfter": 14199,
+      "sha256Before": "11da2a218812cd989e687d57ef7e19f8895b227f7060c22f21a1ab66d88b81b6",
+      "sha256After": "81a4af44d13f33f054431871b29a610d77c3807ed91a0ca937e470cc58bfcc16"
+    }
+  ],
+  "before": [
+    {
+      "mode": "before",
+      "profile": "100K",
+      "cache": "cold",
+      "ttfb": 508.69999999925494,
+      "fcp": 1724,
+      "lcp": 1724,
+      "cls": 0,
+      "dcl": 4565.199999999255,
+      "bodyBytes": 15732,
+      "requests": 7,
+      "transfer": 82199,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8770/before/exit-popup.css?v=20261205-perf-checkout",
+          "transfer": 798,
+          "encoded": 498
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-54495c4b29d03b80.webp",
+          "transfer": 34510,
+          "encoded": 34210
+        },
+        {
+          "name": "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "transfer": 0,
+          "encoded": 0
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-d1e0a411cf1c750e.webp",
+          "transfer": 26538,
+          "encoded": 26238
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/exit-popup.js?v=20261205-perf-checkout",
+          "transfer": 3261,
+          "encoded": 2961
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/checkout-touch.js?v=20261205-perf-checkout",
+          "transfer": 1060,
+          "encoded": 760
+        }
+      ],
+      "longTasks": [],
+      "ready": "interactive",
+      "logo": true,
+      "errors": []
+    },
+    {
+      "mode": "before",
+      "profile": "100K",
+      "cache": "warm",
+      "ttfb": 2819.800000000745,
+      "fcp": 4212,
+      "lcp": 4212,
+      "cls": 0,
+      "dcl": 4809.200000001118,
+      "bodyBytes": 15732,
+      "requests": 9,
+      "transfer": 16332,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8770/before/exit-popup.css?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 498
+        },
+        {
+          "name": "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "transfer": 0,
+          "encoded": 0
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-54495c4b29d03b80.webp",
+          "transfer": 0,
+          "encoded": 34210
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/hero-comparativo-v1.webp",
+          "transfer": 0,
+          "encoded": 43476
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-d1e0a411cf1c750e.webp",
+          "transfer": 0,
+          "encoded": 26238
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/exit-popup.js?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 2961
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/checkout-touch.js?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 760
+        },
+        {
+          "name": "http://127.0.0.1:8770/favicon.ico",
+          "transfer": 300,
+          "encoded": 0
+        }
+      ],
+      "longTasks": [],
+      "ready": "complete",
+      "logo": true,
+      "errors": []
+    },
+    {
+      "mode": "before",
+      "profile": "400K",
+      "cache": "cold",
+      "ttfb": 306.30000000074506,
+      "fcp": 996,
+      "lcp": 996,
+      "cls": 0,
+      "dcl": 1492.0999999996275,
+      "bodyBytes": 15732,
+      "requests": 10,
+      "transfer": 345925,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8770/before/exit-popup.css?v=20261205-perf-checkout",
+          "transfer": 798,
+          "encoded": 498
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-54495c4b29d03b80.webp",
+          "transfer": 34510,
+          "encoded": 34210
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/hero-comparativo-v1.webp",
+          "transfer": 43776,
+          "encoded": 43476
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/exit-popup.js?v=20261205-perf-checkout",
+          "transfer": 3261,
+          "encoded": 2961
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/checkout-touch.js?v=20261205-perf-checkout",
+          "transfer": 1060,
+          "encoded": 760
+        },
+        {
+          "name": "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "transfer": 0,
+          "encoded": 0
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-b51e3d45584d718a.webp",
+          "transfer": 89010,
+          "encoded": 88710
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-d1e0a411cf1c750e.webp",
+          "transfer": 26538,
+          "encoded": 26238
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-620ec831f8f75c58.webp",
+          "transfer": 130940,
+          "encoded": 130640
+        }
+      ],
+      "longTasks": [
+        {
+          "start": 1315.9000000003725,
+          "duration": 83
+        }
+      ],
+      "ready": "interactive",
+      "logo": true,
+      "errors": []
+    },
+    {
+      "mode": "before",
+      "profile": "400K",
+      "cache": "warm",
+      "ttfb": 303.09999999962747,
+      "fcp": 636,
+      "lcp": 636,
+      "cls": 0,
+      "dcl": 889.3999999985099,
+      "bodyBytes": 15732,
+      "requests": 11,
+      "transfer": 16032,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8770/before/exit-popup.css?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 498
+        },
+        {
+          "name": "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "transfer": 0,
+          "encoded": 0
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-54495c4b29d03b80.webp",
+          "transfer": 0,
+          "encoded": 34210
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/hero-comparativo-v1.webp",
+          "transfer": 0,
+          "encoded": 43476
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-b51e3d45584d718a.webp",
+          "transfer": 0,
+          "encoded": 88710
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-620ec831f8f75c58.webp",
+          "transfer": 0,
+          "encoded": 130640
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-8abc251e20ebb1bc.webp",
+          "transfer": 0,
+          "encoded": 118140
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-d1e0a411cf1c750e.webp",
+          "transfer": 0,
+          "encoded": 26238
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/exit-popup.js?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 2961
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/checkout-touch.js?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 760
+        }
+      ],
+      "longTasks": [],
+      "ready": "complete",
+      "logo": true,
+      "errors": []
+    },
+    {
+      "mode": "before",
+      "profile": "1M",
+      "cache": "cold",
+      "ttfb": 158.09999999962747,
+      "fcp": 584,
+      "lcp": 584,
+      "cls": 0,
+      "dcl": 861.0999999996275,
+      "bodyBytes": 15732,
+      "requests": 10,
+      "transfer": 437827,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8770/before/exit-popup.css?v=20261205-perf-checkout",
+          "transfer": 798,
+          "encoded": 498
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-54495c4b29d03b80.webp",
+          "transfer": 34510,
+          "encoded": 34210
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/hero-comparativo-v1.webp",
+          "transfer": 43776,
+          "encoded": 43476
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/exit-popup.js?v=20261205-perf-checkout",
+          "transfer": 3261,
+          "encoded": 2961
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/checkout-touch.js?v=20261205-perf-checkout",
+          "transfer": 1060,
+          "encoded": 760
+        },
+        {
+          "name": "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "transfer": 0,
+          "encoded": 0
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-b51e3d45584d718a.webp",
+          "transfer": 89010,
+          "encoded": 88710
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-620ec831f8f75c58.webp",
+          "transfer": 130940,
+          "encoded": 130640
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-8abc251e20ebb1bc.webp",
+          "transfer": 118440,
+          "encoded": 118140
+        }
+      ],
+      "longTasks": [],
+      "ready": "complete",
+      "logo": true,
+      "errors": []
+    },
+    {
+      "mode": "before",
+      "profile": "1M",
+      "cache": "warm",
+      "ttfb": 159.2999999988824,
+      "fcp": 400,
+      "lcp": 400,
+      "cls": 0,
+      "dcl": 421.59999999962747,
+      "bodyBytes": 15732,
+      "requests": 10,
+      "transfer": 16032,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8770/before/exit-popup.css?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 498
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-54495c4b29d03b80.webp",
+          "transfer": 0,
+          "encoded": 34210
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/hero-comparativo-v1.webp",
+          "transfer": 0,
+          "encoded": 43476
+        },
+        {
+          "name": "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "transfer": 0,
+          "encoded": 0
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-b51e3d45584d718a.webp",
+          "transfer": 0,
+          "encoded": 88710
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-620ec831f8f75c58.webp",
+          "transfer": 0,
+          "encoded": 130640
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-8abc251e20ebb1bc.webp",
+          "transfer": 0,
+          "encoded": 118140
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/exit-popup.js?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 2961
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/checkout-touch.js?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 760
+        }
+      ],
+      "longTasks": [],
+      "ready": "complete",
+      "logo": true,
+      "errors": []
+    },
+    {
+      "mode": "before",
+      "profile": "5M",
+      "cache": "cold",
+      "ttfb": 83.5,
+      "fcp": 344,
+      "lcp": 344,
+      "cls": 0,
+      "dcl": 335.90000000037253,
+      "bodyBytes": 15732,
+      "requests": 9,
+      "transfer": 319387,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8770/before/exit-popup.css?v=20261205-perf-checkout",
+          "transfer": 798,
+          "encoded": 498
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-54495c4b29d03b80.webp",
+          "transfer": 34510,
+          "encoded": 34210
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/hero-comparativo-v1.webp",
+          "transfer": 43776,
+          "encoded": 43476
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/exit-popup.js?v=20261205-perf-checkout",
+          "transfer": 3261,
+          "encoded": 2961
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/checkout-touch.js?v=20261205-perf-checkout",
+          "transfer": 1060,
+          "encoded": 760
+        },
+        {
+          "name": "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "transfer": 0,
+          "encoded": 0
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-b51e3d45584d718a.webp",
+          "transfer": 89010,
+          "encoded": 88710
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-620ec831f8f75c58.webp",
+          "transfer": 130940,
+          "encoded": 130640
+        }
+      ],
+      "longTasks": [],
+      "ready": "complete",
+      "logo": true,
+      "errors": []
+    },
+    {
+      "mode": "before",
+      "profile": "5M",
+      "cache": "warm",
+      "ttfb": 83.69999999925494,
+      "fcp": 228,
+      "lcp": 228,
+      "cls": 0,
+      "dcl": 193.7999999988824,
+      "bodyBytes": 15732,
+      "requests": 9,
+      "transfer": 16032,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8770/before/exit-popup.css?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 498
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-54495c4b29d03b80.webp",
+          "transfer": 0,
+          "encoded": 34210
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/hero-comparativo-v1.webp",
+          "transfer": 0,
+          "encoded": 43476
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/exit-popup.js?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 2961
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/checkout-touch.js?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 760
+        },
+        {
+          "name": "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "transfer": 0,
+          "encoded": 0
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-b51e3d45584d718a.webp",
+          "transfer": 0,
+          "encoded": 88710
+        },
+        {
+          "name": "http://127.0.0.1:8770/before/assets/images/embedded-620ec831f8f75c58.webp",
+          "transfer": 0,
+          "encoded": 130640
+        }
+      ],
+      "longTasks": [],
+      "ready": "complete",
+      "logo": true,
+      "errors": []
+    }
+  ],
+  "after": [
+    {
+      "mode": "after",
+      "profile": "100K",
+      "cache": "cold",
+      "ttfb": 504.09999999962747,
+      "fcp": 1728,
+      "lcp": 1728,
+      "cls": 0,
+      "dcl": 3725.5999999996275,
+      "bodyBytes": 14199,
+      "requests": 7,
+      "transfer": 77290,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8770/after/exit-popup.css?v=20261205-perf-checkout",
+          "transfer": 758,
+          "encoded": 458
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-54495c4b29d03b80.webp",
+          "transfer": 33258,
+          "encoded": 32958
+        },
+        {
+          "name": "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "transfer": 0,
+          "encoded": 0
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-d1e0a411cf1c750e.webp",
+          "transfer": 25268,
+          "encoded": 24968
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/exit-popup.js?v=20261205-perf-checkout",
+          "transfer": 2631,
+          "encoded": 2331
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/checkout-touch.js?v=20261205-perf-checkout",
+          "transfer": 876,
+          "encoded": 576
+        }
+      ],
+      "longTasks": [],
+      "ready": "interactive",
+      "logo": true,
+      "errors": []
+    },
+    {
+      "mode": "after",
+      "profile": "100K",
+      "cache": "warm",
+      "ttfb": 2608.800000000745,
+      "fcp": 3824,
+      "lcp": 3824,
+      "cls": 0,
+      "dcl": 4450.0999999996275,
+      "bodyBytes": 14199,
+      "requests": 9,
+      "transfer": 14799,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8770/after/exit-popup.css?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 458
+        },
+        {
+          "name": "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "transfer": 0,
+          "encoded": 0
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-54495c4b29d03b80.webp",
+          "transfer": 0,
+          "encoded": 32958
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/hero-comparativo-v1.webp",
+          "transfer": 0,
+          "encoded": 43476
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-d1e0a411cf1c750e.webp",
+          "transfer": 0,
+          "encoded": 24968
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/exit-popup.js?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 2331
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/checkout-touch.js?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 576
+        },
+        {
+          "name": "http://127.0.0.1:8770/favicon.ico",
+          "transfer": 300,
+          "encoded": 0
+        }
+      ],
+      "longTasks": [],
+      "ready": "complete",
+      "logo": true,
+      "errors": []
+    },
+    {
+      "mode": "after",
+      "profile": "400K",
+      "cache": "cold",
+      "ttfb": 305.7000000011176,
+      "fcp": 976,
+      "lcp": 976,
+      "cls": 0,
+      "dcl": 1139.6000000014901,
+      "bodyBytes": 14199,
+      "requests": 10,
+      "transfer": 341016,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8770/after/exit-popup.css?v=20261205-perf-checkout",
+          "transfer": 758,
+          "encoded": 458
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-54495c4b29d03b80.webp",
+          "transfer": 33258,
+          "encoded": 32958
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/hero-comparativo-v1.webp",
+          "transfer": 43776,
+          "encoded": 43476
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/exit-popup.js?v=20261205-perf-checkout",
+          "transfer": 2631,
+          "encoded": 2331
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/checkout-touch.js?v=20261205-perf-checkout",
+          "transfer": 876,
+          "encoded": 576
+        },
+        {
+          "name": "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "transfer": 0,
+          "encoded": 0
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-b51e3d45584d718a.webp",
+          "transfer": 89010,
+          "encoded": 88710
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-d1e0a411cf1c750e.webp",
+          "transfer": 25268,
+          "encoded": 24968
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-620ec831f8f75c58.webp",
+          "transfer": 130940,
+          "encoded": 130640
+        }
+      ],
+      "longTasks": [],
+      "ready": "interactive",
+      "logo": true,
+      "errors": []
+    },
+    {
+      "mode": "after",
+      "profile": "400K",
+      "cache": "warm",
+      "ttfb": 303.2000000011176,
+      "fcp": 504,
+      "lcp": 504,
+      "cls": 0,
+      "dcl": 687.0999999996275,
+      "bodyBytes": 14199,
+      "requests": 11,
+      "transfer": 14499,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8770/after/exit-popup.css?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 458
+        },
+        {
+          "name": "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "transfer": 0,
+          "encoded": 0
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-54495c4b29d03b80.webp",
+          "transfer": 0,
+          "encoded": 32958
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/hero-comparativo-v1.webp",
+          "transfer": 0,
+          "encoded": 43476
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-b51e3d45584d718a.webp",
+          "transfer": 0,
+          "encoded": 88710
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-620ec831f8f75c58.webp",
+          "transfer": 0,
+          "encoded": 130640
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-8abc251e20ebb1bc.webp",
+          "transfer": 0,
+          "encoded": 118140
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-d1e0a411cf1c750e.webp",
+          "transfer": 0,
+          "encoded": 24968
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/exit-popup.js?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 2331
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/checkout-touch.js?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 576
+        }
+      ],
+      "longTasks": [],
+      "ready": "complete",
+      "logo": true,
+      "errors": []
+    },
+    {
+      "mode": "after",
+      "profile": "1M",
+      "cache": "cold",
+      "ttfb": 153.2999999988824,
+      "fcp": 580,
+      "lcp": 580,
+      "cls": 0,
+      "dcl": 824.1999999992549,
+      "bodyBytes": 14199,
+      "requests": 9,
+      "transfer": 315748,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8770/after/exit-popup.css?v=20261205-perf-checkout",
+          "transfer": 758,
+          "encoded": 458
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-54495c4b29d03b80.webp",
+          "transfer": 33258,
+          "encoded": 32958
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/hero-comparativo-v1.webp",
+          "transfer": 43776,
+          "encoded": 43476
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/exit-popup.js?v=20261205-perf-checkout",
+          "transfer": 2631,
+          "encoded": 2331
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/checkout-touch.js?v=20261205-perf-checkout",
+          "transfer": 876,
+          "encoded": 576
+        },
+        {
+          "name": "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "transfer": 0,
+          "encoded": 0
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-b51e3d45584d718a.webp",
+          "transfer": 89010,
+          "encoded": 88710
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-620ec831f8f75c58.webp",
+          "transfer": 130940,
+          "encoded": 130640
+        }
+      ],
+      "longTasks": [],
+      "ready": "complete",
+      "logo": true,
+      "errors": []
+    },
+    {
+      "mode": "after",
+      "profile": "1M",
+      "cache": "warm",
+      "ttfb": 155.90000000037253,
+      "fcp": 344,
+      "lcp": 344,
+      "cls": 0,
+      "dcl": 398.7999999988824,
+      "bodyBytes": 14199,
+      "requests": 10,
+      "transfer": 14499,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8770/after/exit-popup.css?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 458
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-54495c4b29d03b80.webp",
+          "transfer": 0,
+          "encoded": 32958
+        },
+        {
+          "name": "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "transfer": 0,
+          "encoded": 0
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/hero-comparativo-v1.webp",
+          "transfer": 0,
+          "encoded": 43476
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-b51e3d45584d718a.webp",
+          "transfer": 0,
+          "encoded": 88710
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-620ec831f8f75c58.webp",
+          "transfer": 0,
+          "encoded": 130640
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-8abc251e20ebb1bc.webp",
+          "transfer": 0,
+          "encoded": 118140
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/exit-popup.js?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 2331
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/checkout-touch.js?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 576
+        }
+      ],
+      "longTasks": [],
+      "ready": "complete",
+      "logo": true,
+      "errors": []
+    },
+    {
+      "mode": "after",
+      "profile": "5M",
+      "cache": "cold",
+      "ttfb": 84.5,
+      "fcp": 364,
+      "lcp": 364,
+      "cls": 0,
+      "dcl": 359.59999999962747,
+      "bodyBytes": 14199,
+      "requests": 9,
+      "transfer": 315748,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8770/after/exit-popup.css?v=20261205-perf-checkout",
+          "transfer": 758,
+          "encoded": 458
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-54495c4b29d03b80.webp",
+          "transfer": 33258,
+          "encoded": 32958
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/hero-comparativo-v1.webp",
+          "transfer": 43776,
+          "encoded": 43476
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/exit-popup.js?v=20261205-perf-checkout",
+          "transfer": 2631,
+          "encoded": 2331
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/checkout-touch.js?v=20261205-perf-checkout",
+          "transfer": 876,
+          "encoded": 576
+        },
+        {
+          "name": "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "transfer": 0,
+          "encoded": 0
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-b51e3d45584d718a.webp",
+          "transfer": 89010,
+          "encoded": 88710
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-620ec831f8f75c58.webp",
+          "transfer": 130940,
+          "encoded": 130640
+        }
+      ],
+      "longTasks": [],
+      "ready": "complete",
+      "logo": true,
+      "errors": []
+    },
+    {
+      "mode": "after",
+      "profile": "5M",
+      "cache": "warm",
+      "ttfb": 84.30000000074506,
+      "fcp": 224,
+      "lcp": 224,
+      "cls": 0,
+      "dcl": 184.30000000074506,
+      "bodyBytes": 14199,
+      "requests": 9,
+      "transfer": 14499,
+      "resources": [
+        {
+          "name": "http://127.0.0.1:8770/after/exit-popup.css?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 458
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-54495c4b29d03b80.webp",
+          "transfer": 0,
+          "encoded": 32958
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/hero-comparativo-v1.webp",
+          "transfer": 0,
+          "encoded": 43476
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/exit-popup.js?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 2331
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/checkout-touch.js?v=20261205-perf-checkout",
+          "transfer": 0,
+          "encoded": 576
+        },
+        {
+          "name": "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "transfer": 0,
+          "encoded": 0
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-b51e3d45584d718a.webp",
+          "transfer": 0,
+          "encoded": 88710
+        },
+        {
+          "name": "http://127.0.0.1:8770/after/assets/images/embedded-620ec831f8f75c58.webp",
+          "transfer": 0,
+          "encoded": 130640
+        }
+      ],
+      "longTasks": [],
+      "ready": "complete",
+      "logo": true,
+      "errors": []
+    }
+  ],
+  "regression": {
+    "visual": [
+      {
+        "file": "index.html",
+        "width": 390,
+        "text": true,
+        "links": true,
+        "sections": true,
+        "geometryAndStyles": true
+      },
+      {
+        "file": "cupom.html",
+        "width": 390,
+        "text": true,
+        "links": true,
+        "sections": true,
+        "geometryAndStyles": true
+      },
+      {
+        "file": "cupom-75.html",
+        "width": 390,
+        "text": true,
+        "links": true,
+        "sections": true,
+        "geometryAndStyles": true
+      },
+      {
+        "file": "index.html",
+        "width": 1440,
+        "text": true,
+        "links": true,
+        "sections": true,
+        "geometryAndStyles": true
+      },
+      {
+        "file": "cupom.html",
+        "width": 1440,
+        "text": true,
+        "links": true,
+        "sections": true,
+        "geometryAndStyles": true
+      },
+      {
+        "file": "cupom-75.html",
+        "width": 1440,
+        "text": true,
+        "links": true,
+        "sections": true,
+        "geometryAndStyles": true
+      },
+      {
+        "file": "index.html",
+        "width": 320,
+        "text": true,
+        "links": true,
+        "sections": true,
+        "geometryAndStyles": true
+      },
+      {
+        "file": "cupom.html",
+        "width": 320,
+        "text": true,
+        "links": true,
+        "sections": true,
+        "geometryAndStyles": true
+      },
+      {
+        "file": "cupom-75.html",
+        "width": 320,
+        "text": true,
+        "links": true,
+        "sections": true,
+        "geometryAndStyles": true
+      }
+    ],
+    "functional": [
+      {
+        "version": "before",
+        "carouselButtons": true,
+        "carouselKeyboard": true,
+        "anchor": true,
+        "backPopup50": true,
+        "scrollLock": true,
+        "close": true,
+        "utm": true,
+        "checkoutMain": true,
+        "checkout50": true,
+        "return75": true,
+        "checkout75": true,
+        "trackerRequests": [
+          "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87"
+        ],
+        "touchScratchBothCoupons": true
+      },
+      {
+        "version": "after",
+        "carouselButtons": true,
+        "carouselKeyboard": true,
+        "anchor": true,
+        "backPopup50": true,
+        "scrollLock": true,
+        "close": true,
+        "utm": true,
+        "checkoutMain": true,
+        "checkout50": true,
+        "return75": true,
+        "checkout75": true,
+        "trackerRequests": [
+          "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87",
+          "https://track.acesso-premium.online/api/t/tracker.js?tid=f417e562-5f2b-49af-85cf-e9382c8b4d87"
+        ],
+        "touchScratchBothCoupons": true
+      }
+    ],
+    "errors": []
+  },
+  "desktop": [
+    {
+      "version": "before",
+      "autoplay": true,
+      "desktopExit50Then75": true,
+      "centered": true,
+      "noThirdOffer": true
+    },
+    {
+      "version": "after",
+      "autoplay": true,
+      "desktopExit50Then75": true,
+      "centered": true,
+      "noThirdOffer": true
+    }
+  ],
+  "static": {
+    "jsAST": true,
+    "cssAST": true,
+    "trackerByteIdentical": true,
+    "externalCssAST": true,
+    "externalJsSyntaxChecks": true
+  },
+  "screenshots": [
+    {
+      "before": "/tmp/webperf-results/before-cupom-75.html-1440.png",
+      "after": "/tmp/webperf-results/after-cupom-75.html-1440.png",
+      "identical": true,
+      "sha256": "14496a71626ae8b1e8c835fd00780c3e750bc0ca56ae2b6911aa096d0ab0c6ea"
+    },
+    {
+      "before": "/tmp/webperf-results/before-cupom-75.html-320.png",
+      "after": "/tmp/webperf-results/after-cupom-75.html-320.png",
+      "identical": true,
+      "sha256": "4e5f2363baaa8a6c12b6dc24e202a98130c11be586cbdb20434559e545c4239c"
+    },
+    {
+      "before": "/tmp/webperf-results/before-cupom-75.html-390.png",
+      "after": "/tmp/webperf-results/after-cupom-75.html-390.png",
+      "identical": true,
+      "sha256": "f5bd33d735fe1e5feadfca14f011e1d46d5e0e6a5def6e45faada17727b4d9b3"
+    },
+    {
+      "before": "/tmp/webperf-results/before-cupom.html-1440.png",
+      "after": "/tmp/webperf-results/after-cupom.html-1440.png",
+      "identical": true,
+      "sha256": "14496a71626ae8b1e8c835fd00780c3e750bc0ca56ae2b6911aa096d0ab0c6ea"
+    },
+    {
+      "before": "/tmp/webperf-results/before-cupom.html-320.png",
+      "after": "/tmp/webperf-results/after-cupom.html-320.png",
+      "identical": true,
+      "sha256": "4e5f2363baaa8a6c12b6dc24e202a98130c11be586cbdb20434559e545c4239c"
+    },
+    {
+      "before": "/tmp/webperf-results/before-cupom.html-390.png",
+      "after": "/tmp/webperf-results/after-cupom.html-390.png",
+      "identical": true,
+      "sha256": "f5bd33d735fe1e5feadfca14f011e1d46d5e0e6a5def6e45faada17727b4d9b3"
+    },
+    {
+      "before": "/tmp/webperf-results/before-index.html-1440.png",
+      "after": "/tmp/webperf-results/after-index.html-1440.png",
+      "identical": true,
+      "sha256": "7c3c68c6dbc0f13e27192295d590c577802db706f67bd1d3b894cc59cf031d7e"
+    },
+    {
+      "before": "/tmp/webperf-results/before-index.html-320.png",
+      "after": "/tmp/webperf-results/after-index.html-320.png",
+      "identical": true,
+      "sha256": "0cd2d386db7da9787ea1beb1a19d8655b91a8d1e4a3549fc32cf0cd75b29fb6c"
+    },
+    {
+      "before": "/tmp/webperf-results/before-index.html-390.png",
+      "after": "/tmp/webperf-results/after-index.html-390.png",
+      "identical": true,
+      "sha256": "aa67a569a63e94d593b2f1370fcaceb3a37941357eeae10dbc266691093c3765"
+    }
+  ],
+  "images": [
+    {
+      "file": "assets/images/embedded-a127108612f9dddc.webp",
+      "before": 243182,
+      "after": 243182,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-2a0e3f23a5b5b42e.webp",
+      "before": 173230,
+      "after": 173230,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-54495c4b29d03b80.webp",
+      "before": 34210,
+      "after": 32958,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-d1e0a411cf1c750e.webp",
+      "before": 26238,
+      "after": 24968,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-a14295e8efda9f40.webp",
+      "before": 37870,
+      "after": 37870,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-4bb022884f1fae92.webp",
+      "before": 174878,
+      "after": 174878,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-b51e3d45584d718a.webp",
+      "before": 88710,
+      "after": 88710,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-b7d44bfef2667c8d.webp",
+      "before": 68504,
+      "after": 68504,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-620ec831f8f75c58.webp",
+      "before": 130640,
+      "after": 130640,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-38393c6e9bb11c1c.webp",
+      "before": 14232,
+      "after": 13044,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-9da3fb9c4685f1b0.webp",
+      "before": 73832,
+      "after": 73832,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-8abc251e20ebb1bc.webp",
+      "before": 118140,
+      "after": 118140,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-e2abbbbd951835f0.webp",
+      "before": 27000,
+      "after": 27000,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-f2ec490051e06682.webp",
+      "before": 113860,
+      "after": 113860,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-56b82748cbf338e1.webp",
+      "before": 66260,
+      "after": 66260,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-76ce04bdac952f37.webp",
+      "before": 36144,
+      "after": 36144,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-f50f61018d07579e.webp",
+      "before": 55522,
+      "after": 55522,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-e1a2a4cfb243e5a4.webp",
+      "before": 36268,
+      "after": 35010,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/hero-comparativo-v1.webp",
+      "before": 43476,
+      "after": 43476,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-a30709af5837d5ab.webp",
+      "before": 12620,
+      "after": 11432,
+      "pixels_identical": true
+    },
+    {
+      "file": "assets/images/embedded-43c615151c96f71e.webp",
+      "before": 219072,
+      "after": 219072,
+      "pixels_identical": true
+    }
+  ]
+}

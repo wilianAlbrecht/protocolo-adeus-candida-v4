@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apresentação</title>
+  <link rel="stylesheet" href="exit-popup.css?v=20261205-perf-checkout">
+  <style>:root{--rosa:#c2185b;--rosa-escuro:#880e4f;--rosa-claro:#fce4ec;--roxo:#6a1b9a;--verde:#00796b;--texto:#1a1a1a;--texto-suave:#444;--fundo:#fffafb;--branco:#ffffff;--cinza:#f5f5f5;--borda:#e0e0e0;--sombra:0 10px 30px rgba(194, 24, 91, 0.08)}*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}body{font-family:'Segoe UI', system-ui, -apple-system, sans-serif;background:var(--fundo);color:var(--texto);line-height:1.6;font-size:17px}.container{max-width:780px;margin:0 auto;padding:0 20px}.hero{background:linear-gradient(180deg, #ffffff 0%, #fff6f9 100%);padding:60px 0 70px;border-bottom:1px solid var(--borda);overflow:hidden}.hero .container{max-width:780px}.hero-wrap{display:block}.hero-content{text-align:center}.badge{display:inline-block;background:#fde7f0;color:var(--rosa-escuro);border:1px solid #f7c7d9;font-size:12px;font-weight:800;letter-spacing:1px;padding:8px 14px;border-radius:999px;margin-bottom:18px;text-transform:uppercase}.hero h1{font-size:clamp(30px, 4.2vw, 46px);font-weight:800;line-height:1.15;color:var(--texto);margin-bottom:16px;letter-spacing:-.5px}.hero h1 span{color:var(--rosa)}.hero .sub{font-size:20px;color:var(--rosa-escuro);font-weight:650;line-height:1.4;margin:0 auto 10px;max-width:560px}.hero-mini{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 auto 22px}.hero-mini span{background:white;border:1px solid #f1d7e2;color:var(--texto-suave);padding:8px 12px;border-radius:999px;font-size:14px;font-weight:600}.hero-actions{display:flex;justify-content:center;align-items:center}.btn{display:inline-block;background:var(--rosa);color:white;font-weight:700;font-size:16px;padding:16px 28px;border-radius:50px;text-decoration:none;transition:all .25s ease;box-shadow:0 6px 20px rgba(194, 24, 91, .22);text-align:center}.btn:hover{background:var(--rosa-escuro);transform:translateY(-2px)}.btn-secondary{background:white;color:var(--rosa);border:2px solid #f3bfd4;box-shadow:none}.btn-secondary:hover{background:#fff2f7}.hero-visual{display:flex;align-items:center;justify-content:center;margin:0 auto 8px}.hero-mockup-image{display:block;width:100%;max-width:470px;height:auto;aspect-ratio:4 / 3;object-fit:contain;margin:0 auto;border-radius:16px;box-shadow:0 18px 36px rgba(136, 14, 79, 0.12)}.mockup-scene{position:relative;width:100%;max-width:470px;height:430px}.mockup-page{position:absolute;background:white;border-radius:18px;box-shadow:0 18px 40px rgba(136, 14, 79, .14);border:1px solid #f1d8e2;overflow:hidden}.page-left{width:220px;height:300px;left:10px;top:80px;transform:rotate(-12deg)}.page-right{width:220px;height:300px;right:10px;top:85px;transform:rotate(10deg)}.page-inner{padding:18px}.line{height:10px;border-radius:999px;background:#f7dce7;margin-bottom:10px}.line.sm{width:55%}.line.md{width:72%}.line.lg{width:92%}.block{height:70px;border-radius:14px;background:linear-gradient(135deg, #fde8f0, #f6e8fb);margin:16px 0}.check-list{margin-top:12px}.check-list div{height:12px;border-radius:999px;background:#e8f4f2;margin-bottom:10px;position:relative;padding-left:18px}.check-list div::before{content:'';position:absolute;left:0;top:1px;width:10px;height:10px;border-radius:50%;background:#66bb6a}.mockup-book{position:absolute;left:50%;top:50%;width:260px;height:360px;transform:translate(-50%, -50%);border-radius:22px;overflow:hidden;box-shadow:0 28px 55px rgba(136, 14, 79, .24);z-index:3;background:linear-gradient(180deg, #fce4ec, #fff);border:1px solid #efc8d8}.book-top{height:42%;background:linear-gradient(135deg, var(--rosa), var(--roxo));padding:20px 22px;color:white;display:flex;flex-direction:column;justify-content:space-between}.book-tag{align-self:flex-start;background:rgba(255, 255, 255, .18);border:1px solid rgba(255, 255, 255, .3);padding:5px 10px;border-radius:999px;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase}.book-title{font-size:28px;font-weight:800;line-height:1.05}.book-bottom{padding:18px 20px}.book-sub{font-size:14px;color:var(--texto-suave);margin-bottom:12px;font-weight:600}.book-pills{display:flex;flex-direction:column;gap:8px}.book-pill{background:#fff4f8;color:var(--rosa-escuro);border:1px solid #f2cad9;padding:8px 10px;border-radius:999px;font-size:12px;font-weight:700;text-align:center}@media (max-width: 900px){.hero-wrap{grid-template-columns:1fr;gap:24px}.hero-content{text-align:center}.hero .sub{margin-left:auto;margin-right:auto}.hero-mini,
+      .hero-actions{justify-content:center}}@media (max-width: 600px){.hero{padding:42px 0 48px}.hero h1{font-size:clamp(27px, 7.5vw, 33px)}.hero .sub{font-size:18px}.hero-mini{gap:6px;margin-bottom:20px}.hero-mini span{font-size:11px;padding:6px 9px}.hero-actions{flex-direction:column;gap:10px}.hero-actions .btn{width:100%}.mockup-scene{max-width:330px;height:320px}.mockup-book{width:200px;height:280px}.book-top{padding:12px 14px;height:43%}.book-tag{font-size:8px;padding:4px 7px}.book-title{font-size:22px}.book-bottom{padding:12px 12px}.book-sub{font-size:11px;margin-bottom:8px}.book-pills{gap:5px}.book-pill{font-size:10px;padding:5px 7px}.page-left,
+      .page-right{width:150px;height:220px;top:70px}.page-left{left:0}.page-right{right:0}.page-inner{padding:12px}.hero-visual{overflow:hidden}.hero-mockup-image{width:100%;max-width:330px;height:auto;aspect-ratio:4 / 3;border-radius:14px}}section{padding:60px 0}h2{font-size:clamp(24px, 4vw, 30px);font-weight:800;margin-bottom:20px;line-height:1.3}h3{font-size:20px;font-weight:700;margin-bottom:12px}.section-title{text-align:center;margin-bottom:40px}.section-title p{color:var(--texto-suave);max-width:520px;margin:12px auto 0}.dor{background:linear-gradient(180deg, #fff7f8 0%, #ffffff 100%);padding:70px 0 72px}.dor .container{max-width:760px}.dor .section-title{margin:0 auto 30px;max-width:720px;background:#ffe1e5;border:1px solid #efadb8;border-radius:22px;padding:26px 24px;box-shadow:0 10px 24px rgba(185, 28, 47, 0.10)}.dor .section-title h2{max-width:650px;margin:0 auto 12px}.dor .section-title p{margin-top:0;color:#a4142e;font-weight:700}.dor-kicker{margin:0 auto 14px;color:#b42318;font-size:12px;font-weight:750;letter-spacing:.13em;text-transform:uppercase}.dor-list{list-style:none;padding:0;margin:0 auto;max-width:660px;display:grid;gap:14px}.dor-list li{display:grid;grid-template-columns:34px minmax(0, 1fr);gap:14px;align-items:start;padding:18px 18px 18px 16px;background:linear-gradient(180deg, #fff5f6 0%, #fff0f2 100%);border:1px solid #f4c7cf;border-left:5px solid #d92d20;border-radius:16px;box-shadow:0 10px 24px rgba(217, 45, 32, 0.06);font-size:17px;line-height:1.52;color:#4a1118}.dor-list li strong{color:#8a1538}.dor-list li::before{content:"✕";display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#d92d20;color:#ffffff;font-weight:900;font-size:16px;line-height:1;margin-top:1px;box-shadow:0 8px 18px rgba(217, 45, 32, 0.18)}.dor-fecho{max-width:610px;margin:28px auto 0;color:var(--rosa-escuro);font-size:18px;font-weight:650;line-height:1.48;text-align:center}@media (max-width: 600px){.dor{padding:54px 0 60px}.dor .section-title{margin-bottom:24px;padding:22px 16px;border-radius:18px}.dor-list{gap:12px}.dor-list li{font-size:16px;gap:12px;padding:16px 14px 16px 13px;grid-template-columns:30px minmax(0, 1fr)}.dor-list li::before{width:27px;height:27px;font-size:15px}.dor-fecho{font-size:17px;margin-top:25px}}.flora-resumo{background:linear-gradient(180deg, #f3fbf5 0%, #ffffff 100%);padding:12px 0 68px;--titulo-inicio:#14532d;--titulo-meio:#15803d;--titulo-fim:#047857}.flora-resumo .container{max-width:760px}.flora-intro{margin:0 auto 30px;max-width:720px;background:#dcf5e4;border:1px solid #a7d9b8;border-radius:22px;padding:26px 24px;text-align:center;box-shadow:0 10px 24px rgba(21, 128, 61, 0.10)}.flora-intro h2{max-width:650px;margin:0 auto 12px}.flora-intro h2 .flora-check{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;margin-right:7px;border-radius:50%;color:#fff;background:#15803d;font:900 16px/1 system-ui, sans-serif;vertical-align:middle}.flora-intro p{max-width:570px;margin:0 auto;color:#166534;font-size:18px;line-height:1.55}.flora-intro p+p{margin-top:18px}.flora-detalhes{background:transparent;border:0;padding:0}.flora-detalhes h2{text-align:center;margin:0 auto 26px}.flora-itens{list-style:none;padding:0;margin:0 auto;max-width:660px;display:grid;gap:14px}.flora-itens li{display:grid;grid-template-columns:34px minmax(0, 1fr);gap:14px;align-items:start;padding:18px 18px 18px 16px;background:linear-gradient(180deg, #f2fbf5 0%, #eaf8ef 100%);border:1px solid #bfe4cc;border-left:5px solid #15803d;border-radius:16px;box-shadow:0 10px 24px rgba(21, 128, 61, 0.06);font-size:17px;line-height:1.52;color:#143e25}.flora-itens strong{color:#166534}.flora-itens li::before{content:"✓";display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#15803d;color:#fff;font-weight:900;font-size:16px;line-height:1;margin-top:1px;box-shadow:0 8px 18px rgba(21, 128, 61, 0.18)}@media (max-width: 600px){.flora-resumo{padding:8px 0 54px}.flora-intro{margin-bottom:24px;padding:22px 16px;border-radius:18px}.flora-intro p{font-size:16px}.flora-itens{gap:12px}.flora-itens li{font-size:16px;gap:12px;padding:16px 14px 16px 13px;grid-template-columns:30px minmax(0, 1fr)}.flora-itens li::before{width:27px;height:27px;font-size:15px}}.comparativo{background:var(--cinza)}.comparativo-acao{margin-top:32px;text-align:center}.comparativo-acao .btn{width:76%;margin-inline:auto}.table-compare{width:100%;border-collapse:collapse;background:white;border-radius:12px;overflow:hidden;box-shadow:var(--sombra)}.table-compare th,
+    .table-compare td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--borda)}.table-compare th{background:var(--rosa);color:white;font-weight:600}.table-compare thead th:nth-child(2){background:#b91c1c}.table-compare thead th:nth-child(3){background:#15803d}.table-compare tbody td:nth-child(2){background:#fef2f2;color:#b91c1c;border-bottom-color:#fecaca}.table-compare tbody td:nth-child(3){background:#f0fdf4;color:#15803d;border-bottom-color:#bbf7d0}.table-compare tr:last-child td{border-bottom:none}.check{color:var(--verde);font-weight:700}.cross{color:#c62828;font-weight:700}.mecanismo{background:white}.mecanismo .flora-lock-highlight{position:relative;display:inline-block;padding-bottom:5px}.mecanismo .flora-lock-highlight::after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;border-radius:999px;background:linear-gradient(90deg, #c2185b, #6a1b9a)}.steps{display:grid;gap:28px}.step{display:block;background:var(--rosa-claro);padding:24px;border-radius:16px}.step-number{flex-shrink:0;width:48px;height:48px;background:var(--rosa);color:white;font-weight:800;font-size:20px;border-radius:50%;display:flex;align-items:center;justify-content:center}.step-heading{display:flex;align-items:center;justify-content:center;gap:12px;margin-bottom:18px}.step h3{margin:0;color:var(--rosa-escuro);text-align:center}.step>div:last-child{min-width:0}.step p{text-align:center}.step-image{display:block;width:100%;max-width:320px;height:auto;margin:18px auto;border-radius:12px}.historia{background:var(--fundo);padding-bottom:60px}.historia-layout{display:grid;grid-template-columns:minmax(0, 0.85fr) minmax(0, 1.15fr);gap:28px;align-items:start}.historia-foto img{display:block;width:100%;height:auto}.historia-conteudo h2{margin:0;font-family:inherit;font-size:clamp(28px, 4vw, 36px);line-height:1.2;font-weight:800;color:var(--rosa-escuro)}.historia-produto{color:var(--rosa)}.historia-conteudo p{margin:20px 0;color:var(--texto-suave);font-family:inherit;font-size:17px;line-height:1.7;font-weight:400}.historia-conteudo p strong{color:var(--rosa-escuro);font-weight:750}.historia-acao{padding-top:30px;text-align:center}.historia .historia-botao{width:100%;background:#15803d;padding:16px 24px;box-shadow:0 6px 20px rgba(21, 128, 61, .22)}.historia .historia-botao:hover{background:#166534}@media (max-width: 600px){.historia-layout{grid-template-columns:minmax(0, 1fr);gap:24px}.historia-conteudo h2{width:100%;margin:0 auto;text-align:center}.historia-conteudo p{margin-bottom:0}.historia-acao{padding-top:24px}}.recebe{background:white}.recebe-grid{display:grid;gap:16px}.recebe-item{display:flex;gap:14px;align-items:flex-start;padding:16px;background:var(--cinza);border-radius:12px}.recebe-item .icon{font-size:24px;flex-shrink:0}.oferta{background:linear-gradient(180deg, #fff 0%, var(--rosa-claro) 100%);text-align:center}.oferta-box{background:white;border-radius:20px;padding:40px 30px;box-shadow:0 15px 40px rgba(194, 24, 91, 0.15);border:2px solid var(--rosa);max-width:480px;margin:0 auto}.preco-de{text-decoration:line-through;color:#999;font-size:18px}.preco-por{font-size:42px;font-weight:800;color:var(--rosa);margin:8px 0 4px}.preco-por span{font-size:20px;font-weight:600}.urgencia{background:#fff3e0;color:#e65100;font-weight:600;padding:10px 16px;border-radius:8px;margin:20px 0;font-size:15px}.garantia{margin-top:24px;font-size:14px;color:var(--texto-suave)}.garantia strong{color:var(--verde)}.depoimentos{background:var(--cinza)}.depoimento{background:white;padding:24px;border-radius:14px;margin-bottom:16px;box-shadow:var(--sombra)}.depoimento .autor{font-weight:700;margin-top:12px;color:var(--rosa);font-size:15px}.faq{background:var(--fundo)}.faq .section-title h2{color:var(--rosa-escuro);font-weight:800}.faq details{background:white;border:1px solid #f1d7e2;border-radius:14px;margin-bottom:14px;padding:20px;box-shadow:var(--sombra)}.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;font-weight:700;cursor:pointer;list-style:none;color:var(--texto);line-height:1.4}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";display:flex;align-items:center;justify-content:center;flex:0 0 30px;height:30px;border-radius:50%;background:var(--rosa-claro);color:var(--rosa);font-size:22px;font-weight:600}.faq summary:focus-visible{outline:3px solid var(--rosa);outline-offset:5px;border-radius:4px}.faq details[open]{border-color:var(--rosa)}.faq details[open] summary{margin-bottom:14px;color:var(--rosa-escuro)}.faq details[open] summary::after{content:"−";background:var(--rosa);color:white}.faq details p{color:var(--texto-suave);font-size:16px;line-height:1.7}footer{background:#1a1a1a;color:#ccc;text-align:center;padding:30px 20px;font-size:13px}footer a{color:#fff}@media (max-width: 600px){.btn{display:block;width:100%;text-align:center}.oferta-box{padding:30px 20px}}.prova-whatsapp{background:#fff;padding:44px 0 54px;text-align:center;overflow:hidden}.prova-whatsapp .container{max-width:780px}.prova-whatsapp h2{font-size:clamp(23px, 5vw, 31px);line-height:1.25;margin:0 auto 14px;max-width:650px}.prova-whatsapp .prova-sub{font-size:clamp(16px, 3.6vw, 19px);line-height:1.55;color:var(--texto-suave);margin:0 auto 24px;max-width:580px}.prova-whatsapp .prova-sub strong{color:var(--rosa-escuro)}.prova-whatsapp .prova-print{max-width:480px;width:100%;margin:0 auto 24px}.prova-whatsapp .prova-print img{display:block;width:100%;height:auto;object-fit:contain;border-radius:10px;box-shadow:0 8px 24px rgba(0, 0, 0, .07)}.prova-whatsapp .prova-print-placeholder{min-height:285px;border:1.5px dashed #dfb1c4;border-radius:16px;padding:38px 24px;background:#fff9fb;color:#785868;display:flex;flex-direction:column;gap:10px;align-items:center;justify-content:center;font-size:14px}.prova-whatsapp .prova-print-placeholder svg{color:#c2185b;opacity:.67;margin-bottom:3px}.prova-whatsapp .prova-print-placeholder strong{font-size:17px;color:#7c1744}.prova-whatsapp .prova-print-placeholder p{margin-top:6px}.prova-whatsapp .prova-print-placeholder a{display:inline-block;margin-top:12px;color:var(--rosa-escuro);font-weight:650;text-underline-offset:3px}.prova-whatsapp .btn{max-width:480px}@media (max-width:600px){.prova-whatsapp{padding:38px 0 46px}.prova-whatsapp .prova-sub{margin-bottom:22px}.prova-whatsapp .prova-print{margin-bottom:24px}}.hero{padding-top:16px}.hero-logo{display:block;width:180px;max-width:52.5%;height:112.5px;object-fit:cover;object-position:center;margin:0 auto 6px}.whatsapp-carousel{--whatsapp-print-width:min(289px, calc((100vw - 120px) * .84));position:relative;width:100%;margin:0 auto 24px}.whatsapp-slides{display:flex;gap:16px;width:100%;padding-inline:calc((100% - var(--whatsapp-print-width)) / 2);overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain}.whatsapp-slides::-webkit-scrollbar{display:none}.whatsapp-slide{flex:0 0 var(--whatsapp-print-width);min-width:0;margin:0;overflow:hidden;border-radius:12px;background:#141414}.whatsapp-slide[hidden]{display:none}.whatsapp-slide img{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:contain}.dor-transicao-titulo{margin:28px auto 16px;text-align:center;font-weight:800;color:var(--rosa-escuro)}.dor-transicao{margin:0 auto}.dor-transicao img{display:block;width:100%;height:auto;border-radius:12px}.rotina-checklist{background:var(--rosa-claro);padding:40px 0 60px}.rotina-intro{padding:0 15px 30px;text-align:center;font:400 20px/1.5 "Times New Roman", serif;color:#623405}.rotina-intro strong{color:inherit;font-weight:700}.rotina-conteudo{display:grid;grid-template-columns:66% 34%;align-items:center}.rotina-lista{display:grid;gap:20px;list-style:none;margin:0;padding:0}.rotina-lista li{display:flex;align-items:center;gap:0;padding:0;color:#623405;font:500 20px/1.3 "Times New Roman", serif;text-align:left}.rotina-lista li svg{flex:0 0 26px;width:26px;height:26px;margin:10px;fill:currentColor}.rotina-lista li span{min-width:0}.rotina-imagem{margin:0}.rotina-imagem img{display:block;width:100%;height:auto}.checkout-v1{background:linear-gradient(180deg, var(--fundo), var(--rosa-claro));padding:40px 0;color:var(--texto);text-align:center;font-family:inherit}.checkout-v1 .container{max-width:780px}.checkout-v1 h2{margin:0 auto 24px;color:var(--rosa-escuro);font-size:clamp(26px, 4.5vw, 34px);line-height:1.2;font-weight:800;letter-spacing:-0.5px}.checkout-mockup{display:block;width:100%;height:auto;margin:0 auto}.checkout-produto{margin:24px 0;color:var(--rosa);font-size:clamp(24px, 4vw, 30px);line-height:1.2;font-weight:800}.checkout-itens{list-style:none;margin:0 auto 40px;padding:0;max-width:540px;text-align:left}.checkout-itens li{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid #f1d7e2;color:var(--texto-suave);font-size:16px;font-weight:500;line-height:1.5}.checkout-itens svg{flex:0 0 23px;width:23px;height:23px;margin:0;color:#15803d;fill:currentColor}.checkout-itens span{min-width:0}.checkout-unico{color:var(--texto-suave);font-size:18px;font-weight:500;line-height:1.4}.checkout-de{margin:10px 0;font-size:clamp(26px, 5vw, 34px);font-weight:600;line-height:1.2;color:#b91c1c}.checkout-valor{margin:8px 0 24px;color:#15803d;font-size:clamp(52px, 13vw, 76px);line-height:1.1;font-weight:850;letter-spacing:-2px;font-variant-numeric:tabular-nums}.checkout-v1 .checkout-botao{display:inline-block;width:76%;padding:16px 12px;background:#15803d;color:#fff;font-family:inherit;font-weight:750;box-shadow:0 6px 20px rgba(21, 128, 61, .22)}.checkout-v1 .checkout-botao:hover{background:#166534}@keyframes checkout-zoom{0%,
+      100%{transform:scale(1)}50%{transform:scale(1.2)}}.btn.btn-pulse{animation:checkout-zoom 2s linear infinite}@media (prefers-reduced-motion: reduce){.btn.btn-pulse{animation:none}}.checkout-selos{display:block;width:39%;height:auto;margin:8px auto 20px}.checkout-vagas{margin:24px 0;color:var(--texto);font-family:inherit;font-size:18px;font-weight:600;line-height:1.5;text-align:center}.checkout-vagas-vermelho{color:#b91c1c}.checkout-vagas-verde{color:#15803d}.checkout-contagem{display:flex;justify-content:center;gap:18px;margin:24px auto;font-family:system-ui, sans-serif}.checkout-contagem>div{position:relative;min-width:64px;padding:12px 8px;border:1px solid #f1d7e2;border-radius:12px;background:#fff6f9}.checkout-contagem>div:not(:last-child)::after{content:":";position:absolute;right:-14px;top:15px;color:var(--rosa-escuro);font-size:28px;font-weight:700}.checkout-contagem span{display:block;color:var(--rosa-escuro);font-size:clamp(28px, 8vw, 38px);font-weight:800;font-variant-numeric:tabular-nums;line-height:1.2}.checkout-contagem small{display:block;margin-top:4px;color:var(--texto-suave);font-size:11px}.checkout-v1 .garantia{margin-top:24px}.social-comments{padding:8px;border-radius:12px;background:#fff;font-family:Helvetica, Arial, sans-serif}.social-comment{display:flex;align-items:flex-start;gap:8px}.social-avatar{flex-shrink:0;width:48px;height:48px;object-fit:cover;border-radius:50%}.social-reply .social-avatar{width:36px;height:36px}.social-content{flex:1;min-width:0}.social-name{color:#385898;font-size:14px;line-height:1.358;font-weight:600;text-transform:capitalize}.social-text{margin:4px 0 6px;color:#1c1e21;font-size:14px;line-height:19.12px;font-weight:400;overflow-wrap:break-word}.social-meta{display:flex;align-items:center;flex-wrap:wrap;gap:4px;color:#4267b2;font-size:12px;line-height:16px;font-weight:400}.social-meta time{color:#90949c}.social-likes{display:inline-flex;align-items:center;gap:4px;color:#1c1e21}.social-likes img{display:block;width:14px;height:14px}.social-replies{margin:12px 0 0 48px;padding-left:8px;border-left:1px dotted #d3d6db}.garantia-v1{padding:30px 0;background:#030303;color:#fff;text-align:center;font-family:Arial, sans-serif}.garantia-v1 .container{padding-right:30px;padding-left:30px}.garantia-v1 img{display:block;width:57%;max-width:568px;height:auto;margin:0 auto 20px}.garantia-v1 h2{margin:0 0 20px;color:#fff;font-size:24px;line-height:1.3;font-weight:700}.garantia-v1 p{margin:0;color:#fff;font-size:17px;line-height:1.5;font-weight:500}body section h2.dobra-titulo{max-width:680px;width:100%;margin:0 auto 20px;font-family:'Segoe UI', system-ui, -apple-system, sans-serif;font-size:clamp(30px, 5.5vw, 44px);font-weight:900;line-height:1.15;letter-spacing:-0.8px;text-wrap:balance;text-align:center;color:var(--rosa-escuro)}body section h2.dobra-titulo .historia-produto{color:inherit}.garantia-v1{--titulo-inicio:#f9a8d4;--titulo-meio:#f472b6;--titulo-fim:#d8b4fe}body .garantia-v1 h2.dobra-titulo{color:#f9a8d4}@supports (-webkit-background-clip: text) or (background-clip: text){body section h2.dobra-titulo{background:linear-gradient(110deg, var(--titulo-inicio, #880e4f) 0%, var(--titulo-meio, #c2185b) 48%, var(--titulo-fim, #6a1b9a) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}body .garantia-v1 h2.dobra-titulo{color:transparent}}.hero-photo-pair{display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:8px;width:100%;max-width:620px;margin:24px auto 18px}.hero-photo-pair svg{display:block;width:100%;height:auto;aspect-ratio:560 / 634;overflow:hidden;border:1px solid #f1d7e2;border-radius:16px;background:#eee;box-shadow:0 8px 20px rgba(136, 14, 79, .10)}@media (max-width: 600px){.hero-photo-pair{max-width:none;margin-top:18px;gap:6px}.hero .hero-visual{margin-left:-10px;margin-right:-10px}}.hero .sub{line-height:1.75}.hero .sub-destaque{background:#f11;color:#fff;padding:3px 8px;-webkit-box-decoration-break:clone;box-decoration-break:clone}.flora-detalhes .flora-titulo-destaque{color:var(--rosa-escuro)}@supports (-webkit-background-clip: text) or (background-clip: text){.flora-detalhes .flora-titulo-destaque{background:linear-gradient(110deg, #880e4f 0%, #c2185b 48%, #6a1b9a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}}body section h2.dobra-titulo.flora-titulo-preto{background:none;color:#000;font-weight:900}</style>
+<script>
+(function(s,e,n,t,i){s[n]=s[n]||function(){(s[n].q=s[n].q||[]).push(arguments)};
+var js=e.createElement('script');js.async=1;js.src=t+'?tid='+i;
+e.head.appendChild(js)})(window,document,'trk','https://track.acesso-premium.online/api/t/tracker.js','f417e562-5f2b-49af-85cf-e9382c8b4d87');
+</script>
+</head>
+
+<body>
+  <!-- HERO — ETAPA 1 ATUALIZADA -->
+  <header class="hero" id="hero">
+    <div class="container">
+      <div class="hero-wrap">
+        <div class="hero-content">
+          <img src="assets/images/embedded-54495c4b29d03b80.webp" width="1080" height="1080" alt="Logo Adeus candidíase" decoding="async" class="hero-logo" fetchpriority="high">
+          <h1>O Protocolo Natural Testado por <span>+ de 3.251 Mulheres</span> para Dizer Adeus ao
+            <span>Corrimento</span> <span>Desconforto</span> e o <span>Mau Cheiro</span></h1>
+          <p class="sub"><span class="sub-destaque">Sem Depender de Pomadas e</span><br><span class="sub-destaque">Remédios Caros com Segurança</span></p>
+          <div class="hero-visual">
+            <figure class="hero-photo-pair" aria-label="Fotos originais da v1">
+              <svg viewBox="40 190 560 634" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Primeira foto original da v1">
+                <image href="assets/images/hero-comparativo-v1.webp" width="1536" height="864" />
+              </svg>
+              <svg viewBox="980 220 524 604" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Segunda foto original da v1">
+                <image href="assets/images/hero-comparativo-v1.webp" width="1536" height="864" />
+              </svg>
+            </figure>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#mecanismo" class="btn">CONHEÇA O PROTOCOLO</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- PROVA SOCIAL — prints originais da v1 -->
+  <section class="prova-whatsapp" id="prova-social-whatsapp" aria-labelledby="prova-whatsapp-titulo">
+    <div class="container">
+      <h2 id="prova-whatsapp-titulo" class="dobra-titulo">Essas são as mulheres que se livraram do corrimento</h2>
+      <p class="prova-sub">Tem mulheres por ai se libertando disso com o Protocolo Adeus Cândida 30D.<br>E você pode ser
+        a próxima.</p>
+      <div class="whatsapp-carousel" role="region" aria-roledescription="carrossel" aria-label="Relatos originais no WhatsApp">
+        <div class="whatsapp-slides" aria-live="off">
+          <figure class="whatsapp-slide" role="group" aria-roledescription="slide" aria-label="1 de 8"><img src="assets/images/embedded-b51e3d45584d718a.webp" width="1080" height="1920" alt="Print original de relato no WhatsApp — 1 de 8" decoding="async" loading="lazy"></figure>
+          <figure class="whatsapp-slide" role="group" aria-roledescription="slide" aria-label="2 de 8"><img src="assets/images/embedded-620ec831f8f75c58.webp" width="1080" height="1920" alt="Print original de relato no WhatsApp — 2 de 8" decoding="async" loading="lazy"></figure>
+          <figure class="whatsapp-slide" role="group" aria-roledescription="slide" aria-label="3 de 8"><img src="assets/images/embedded-8abc251e20ebb1bc.webp" width="1080" height="1920" alt="Print original de relato no WhatsApp — 3 de 8" decoding="async" loading="lazy"></figure>
+          <figure class="whatsapp-slide" role="group" aria-roledescription="slide" aria-label="4 de 8"><img src="assets/images/embedded-2a0e3f23a5b5b42e.webp" width="1080" height="1920" alt="Print original de relato no WhatsApp — 4 de 8" decoding="async" loading="lazy"></figure>
+          <figure class="whatsapp-slide" role="group" aria-roledescription="slide" aria-label="5 de 8"><img src="assets/images/embedded-f2ec490051e06682.webp" width="1080" height="1920" alt="Print original de relato no WhatsApp — 5 de 8" decoding="async" loading="lazy"></figure>
+          <figure class="whatsapp-slide" role="group" aria-roledescription="slide" aria-label="6 de 8"><img src="assets/images/embedded-b7d44bfef2667c8d.webp" width="1080" height="1920" alt="Print original de relato no WhatsApp — 6 de 8" decoding="async" loading="lazy"></figure>
+          <figure class="whatsapp-slide" role="group" aria-roledescription="slide" aria-label="7 de 8"><img src="assets/images/embedded-56b82748cbf338e1.webp" width="1080" height="1920" alt="Print original de relato no WhatsApp — 7 de 8" decoding="async" loading="lazy"></figure>
+          <figure class="whatsapp-slide" role="group" aria-roledescription="slide" aria-label="8 de 8"><img src="assets/images/embedded-9da3fb9c4685f1b0.webp" width="1080" height="1920" alt="Print original de relato no WhatsApp — 8 de 8" decoding="async" loading="lazy"></figure>
+        </div>
+      </div>
+      <a href="#oferta" class="btn btn-pulse">QUERO MEU PROTOCOLO AGORA MESMO!</a>
+    </div>
+  </section>
+
+
+
+  <!-- ETAPA 2: DOR — copy original, apresentação em checklist -->
+  <section class="dor" id="dor" aria-labelledby="dor-title">
+    <div class="container">
+      <div class="section-title">
+        <h2 id="dor-title" class="dobra-titulo">Por que os tratamentos convencionais não funcionam em você?</h2>
+        <p>A verdade que ninguém te fala:</p>
+      </div>
+      <ul class="dor-list">
+        <li><span><strong>Tratam só por fora</strong> — o fungo continua impregnado no tecido vaginal.</span></li>
+        <li><span><strong>Ignoram o intestino e o pH interno</strong> — fatores essenciais para o equilíbrio da
+            flora.</span></li>
+        <li><span><strong>Destruem a flora natural</strong> com químicos fortes, em vez de fortalecê-la.</span></li>
+        <li><span><strong>Não impedem a volta</strong> — e a candidíase sempre retorna mais forte.</span></li>
+        <li><span><strong>Podem piorar o desequilíbrio</strong> e abrir caminho para outros problemas.</span></li>
+      </ul>
+      <h3 class="dor-transicao-titulo">Por isso você melhora alguns dias</h3>
+      <figure class="dor-transicao">
+        <img src="assets/images/embedded-d1e0a411cf1c750e.webp" width="1080" height="350" alt="Imagem original da v1 sobre a volta dos sintomas após alguns dias de melhora" loading="lazy" decoding="async">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ETAPA 2B: O QUE O PRODUTO FAZ — copy preservada da referência enviada -->
+  <section class="flora-resumo" id="flora-lock-3f" aria-labelledby="flora-resumo-titulo">
+    <div class="container">
+      <div class="flora-intro">
+        <h2 id="flora-resumo-titulo" class="dobra-titulo"><span class="flora-check" aria-hidden="true">✓</span> Já o
+          Protocolo Adeus Cândida 30D é diferente.</h2>
+        <p>Ele foi criado para <strong>tratar a causa raiz</strong>, e não só os sintomas.</p>
+        <p>E isso é possível porque utilizamos uma técnica jamais antes vista chamada de <strong>FloraLock 3F</strong>
+        </p>
+      </div>
+      <div class="flora-detalhes">
+        <h2 class="dobra-titulo flora-titulo-preto">🌿 Como age o <strong class="flora-titulo-destaque"><u>FloraLock
+              3F</u></strong> no seu copo:</h2>
+        <ol class="flora-itens">
+          <li><span>1. <strong>Filtra o seu corpo por dentro</strong> com o elixir e o shot removendo as impurezas que
+              alimentam o fungo da candidíase</span></li>
+          <li><span>2. <strong>Fortalece a sua flora</strong> com banhos restauradores, arrancando todo o corrimento,
+              mau cheiro e coceira <strong>trazendo alivio imediato</strong></span></li>
+          <li><span>3. <strong>Blinda o seu corpo contra a reinfecção</strong>, trazendo a paz e a tranquilidade de quem
+              <strong>nunca mais vai precisar se preocupar</strong> com a candidíase novamente</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARATIVO -->
+  <section class="comparativo" id="comparativo">
+    <div class="container">
+      <div class="section-title">
+        <h2 class="dobra-titulo">Comparativo claro</h2>
+      </div>
+      <table class="table-compare">
+        <thead>
+          <tr>
+            <th>O que você precisa</th>
+            <th>Tratamento Comum</th>
+            <th>Protocolo Adeus Cândida</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Trata os sintomas?</td>
+            <td class="check">✓</td>
+            <td class="check">✓</td>
+          </tr>
+          <tr>
+            <td>Atua na causa real?</td>
+            <td class="cross">✗</td>
+            <td class="check">✓</td>
+          </tr>
+          <tr>
+            <td>Equilibra a flora?</td>
+            <td class="cross">✗</td>
+            <td class="check">✓</td>
+          </tr>
+          <tr>
+            <td>Atua por dentro e por fora?</td>
+            <td class="cross">✗</td>
+            <td class="check">✓</td>
+          </tr>
+          <tr>
+            <td>Ajuda a evitar que volte?</td>
+            <td class="cross">✗</td>
+            <td class="check">✓</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="comparativo-acao">
+        <a href="#oferta" class="btn btn-pulse">QUERO MEU PROTOCOLO AGORA MESMO!</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MECANISMO -->
+  <section class="mecanismo" id="mecanismo">
+    <div class="container">
+      <div class="section-title">
+        <h2 class="dobra-titulo">Como funciona o Protocolo Adeus Cândida 30D</h2>
+        <p>Ele foi criado para tratar a causa raiz usando a técnica <strong class="flora-lock-highlight">FloraLock
+            3F</strong>.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div>
+            <div class="step-heading">
+              <div class="step-number">1</div>
+              <h3>Shot Matinal</h3>
+            </div><img class="step-image" src="assets/images/embedded-f50f61018d07579e.webp" width="1024" height="1024" alt="Shot Matinal" loading="lazy" decoding="async">
+            <p>Uma <strong>bebida matinal de 5 ingrediente</strong> que provavelmente você tem em casa.<br><br>Este shot
+              age diretamente no seu <strong>sistema imunológico</strong>, ajudando a equilibrar o <strong>seu intestino
+                que está diretamente ligado a sua flora vaginal</strong>, criando <strong>enzimas antifúngicas</strong>
+              que ajuda no combate da candidíase.<br>(corrimento, e mau cheiro )</p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <div class="step-heading">
+              <div class="step-number">2</div>
+              <h3>Garrafada Reprogramadora</h3>
+            </div><img class="step-image" src="assets/images/embedded-4bb022884f1fae92.webp" width="1024" height="1024" alt="Garrafada Reprogramadora" loading="lazy" decoding="async">
+            <p>Uma <strong>garrafada de 7 ervas medicinais </strong>criada pala <strong>tribo indígena Yanomami</strong>
+              e passado de geração em geração.<br>Apesar de ser uma receita milenar, as ervas <strong>podem ser
+                encontradas no supermercado ou em loja de produtos naturais</strong>.<br><br>Esta garrafada ajuda a
+              cortar o fungo da candidíase pela raiz, ela reprograma seu sistema biológico, <strong>transformando o seu
+                corpo em um inimigo natural da candidíase</strong>.<br><br>Está garrafada é essencial para que o fungo
+              <strong>não volte nunca mais</strong>.<br></p>
+          </div>
+        </div>
+        <div class="step">
+          <div>
+            <div class="step-heading">
+              <div class="step-number">3</div>
+              <h3>Banhos de Assento em 4 Fases</h3>
+            </div><img class="step-image" src="assets/images/embedded-e2abbbbd951835f0.webp" width="1024" height="1024" alt="Banhos de Assento em 4 Fases" loading="lazy" decoding="async">
+            <p><strong>Primeira fase:</strong> Ajuda <strong>aliviar a coceira e a irritação</strong> e também
+              <strong>reduzir a inflamação</strong>.<br><strong>Segunda fase:</strong> <strong>Controla a
+                umidade</strong>, fecha os poros, e <strong>estimula a cicatrização</strong>.<br><strong>Terceira
+                fase:</strong> <strong>Fortalecer a barreira natural</strong> e <strong>dificultar a proliferação dos
+                fungos</strong>.<br><strong>Quarta fase:</strong> <strong>Equilibrar a flora vaginal</strong>, e manter
+              a <strong>região intima blindada contra a candidíase</strong>.<br>Seguindo essas quatros fases você estará
+              brindada de uma vez por todas, <strong>livre de coceiras, desconforto, corrimento e mau cheiro</strong>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROTINA — texto e checklist originais da v1 -->
+  <section class="rotina-checklist" id="rotina-checklist" aria-label="Passo a passo simples para sua rotina">
+    <div class="container">
+      <div class="rotina-intro">
+        <p><strong>Tudo isso com um passo a passo simples, natural e fácil de encaixar na rotina.</strong><br><br>Sem
+          ter que expor sua intimidade, sem dietas malucas e sem viver refém de pomadas.</p>
+      </div>
+      <div class="rotina-conteudo">
+        <ul class="rotina-lista">
+          <li><svg aria-hidden=true focusable=false data-prefix=fas data-icon=circle-check class="svg-inline--fa fa-circle-check icon_icon__geVnl" role=img xmlns=http://www.w3.org/2000/svg viewBox="0 0 512 512">
+              <path fill=currentColor d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z">
+              </path>
+            </svg><span>Rápido de entender</span></li>
+          <li><svg aria-hidden=true focusable=false data-prefix=fas data-icon=circle-check class="svg-inline--fa fa-circle-check icon_icon__geVnl" role=img xmlns=http://www.w3.org/2000/svg viewBox="0 0 512 512">
+              <path fill=currentColor d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z">
+              </path>
+            </svg><span>Fácil de aplicar</span></li>
+          <li><svg aria-hidden=true focusable=false data-prefix=fas data-icon=circle-check class="svg-inline--fa fa-circle-check icon_icon__geVnl" role=img xmlns=http://www.w3.org/2000/svg viewBox="0 0 512 512">
+              <path fill=currentColor d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z">
+              </path>
+            </svg><span>Funciona mesmo na correria do dia a dia</span></li>
+          <li><svg aria-hidden=true focusable=false data-prefix=fas data-icon=circle-check class="svg-inline--fa fa-circle-check icon_icon__geVnl" role=img xmlns=http://www.w3.org/2000/svg viewBox="0 0 512 512">
+              <path fill=currentColor d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z">
+              </path>
+            </svg><span>Ideal para quem já tentou de tudo para combater a Candidíase de repetição. (corrimento, coceira,
+              mau cheiro)</span></li>
+        </ul>
+        <figure class="rotina-imagem"><img src="assets/images/embedded-a127108612f9dddc.webp" width="1080" height="1920" alt="Imagem original dos ingredientes naturais do protocolo" loading="lazy" decoding="async"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHECKOUT — oferta original da v1 -->
+  <section class="checkout-v1" id="oferta" aria-labelledby="checkout-titulo">
+    <div class="container">
+      <div class="oferta-box checkout-card">
+        <h2 id="checkout-titulo" class="dobra-titulo">Aqui está um pequeno resumo de tudo o que você vai receber</h2>
+        <img class="checkout-mockup" src="assets/images/embedded-43c615151c96f71e.webp" width="1600" height="900" alt="Materiais do Protocolo Adeus Cândida 30D e bônus" loading="lazy" decoding="async">
+        <h3 class="checkout-produto">Protocolo Adeus<br>Cândida 30D</h3>
+        <ul class="checkout-itens" id="recebe">
+          <li><svg aria-hidden=true focusable=false data-prefix=fas data-icon=circle-check class="fa-circle-check icon_icon__geVnl svg-inline--fa" role=img xmlns=http://www.w3.org/2000/svg viewBox="0 0 512 512">
+              <path fill=currentColor d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z">
+              </path>
+            </svg><span>Shot de 5 ingrediente (passo 1)</span></li>
+          <li><svg aria-hidden=true focusable=false data-prefix=fas data-icon=circle-check class="fa-circle-check icon_icon__geVnl svg-inline--fa" role=img xmlns=http://www.w3.org/2000/svg viewBox="0 0 512 512">
+              <path fill=currentColor d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z">
+              </path>
+            </svg><span>Garrafada indígena de 7 ervas medicinais (passo 2)</span></li>
+          <li><svg aria-hidden=true focusable=false data-prefix=fas data-icon=circle-check class="icon_icon__geVnl fa-circle-check svg-inline--fa" role=img xmlns=http://www.w3.org/2000/svg viewBox="0 0 512 512">
+              <path fill=currentColor d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z">
+              </path>
+            </svg><span>Banho de assento de 4 fases (passo 3)</span></li>
+          <li><svg aria-hidden=true focusable=false data-prefix=fas data-icon=circle-check class="icon_icon__geVnl svg-inline--fa fa-circle-check" role=img xmlns=http://www.w3.org/2000/svg viewBox="0 0 512 512">
+              <path fill=currentColor d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z">
+              </path>
+            </svg><span>Checklist de cada passo para não se perder e fazer tudo certinho</span></li>
+          <li><svg aria-hidden=true focusable=false data-prefix=fas data-icon=circle-check class="fa-circle-check svg-inline--fa icon_icon__geVnl" role=img xmlns=http://www.w3.org/2000/svg viewBox="0 0 512 512">
+              <path fill=currentColor d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z">
+              </path>
+            </svg><span>Bônus: truque dos óleos secretos</span></li>
+          <li><svg aria-hidden=true focusable=false data-prefix=fas data-icon=circle-check class="svg-inline--fa icon_icon__geVnl fa-circle-check" role=img xmlns=http://www.w3.org/2000/svg viewBox="0 0 512 512">
+              <path fill=currentColor d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM369 209L241 337c-9.4 9.4-24.6 9.4-33.9 0l-64-64c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l47 47L335 175c9.4-9.4 24.6-9.4 33.9 0s9.4 24.6 0 33.9z">
+              </path>
+            </svg><span>Bônus: Segredos da higiene intima</span></li>
+        </ul>
+        <div class="checkout-precos" id="cta">
+          <p class="checkout-de">De <span><s>R$97,90</s></span><br></p>
+          <p class="checkout-unico">por</p>
+          <p class="checkout-valor">R$27,90</p>
+          <a class="btn checkout-botao btn-pulse" href="https://pay.cakto.com.br/xfgw763_1338538"><span>QUERO MEU
+              PROTOCOLO AGORA MESMO!</span></a>
+          <img class="checkout-selos" src="assets/images/embedded-e1a2a4cfb243e5a4.webp" width="1080" height="300" alt="Selos de compra segura" loading="lazy" decoding="async">
+          <p class="checkout-vagas">Restam apenas <span class="checkout-vagas-vermelho">31</span> vagas pelo valor de
+            <strong class="checkout-vagas-verde">R$27,90</strong><br>depois subirá para <span class="checkout-vagas-vermelho">R$97,90</span></p>
+          <div class="checkout-contagem" role="timer" aria-label="Contagem regressiva" aria-live="off">
+            <div><span>08</span><small>Horas</small></div>
+            <div><span>14</span><small>Minutos</small></div>
+            <div><span>53</span><small>Segundos</small></div>
+          </div>
+          <div class="garantia"><strong>100% de garantia</strong><br>Se você não gostar em até 7 dias, devolvemos seu
+            dinheiro sem perguntas.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HISTÓRIA — apresentação original da v1, nome atualizado -->
+  <section class="historia" id="historia" aria-labelledby="criadora-titulo">
+    <div class="container historia-layout">
+      <div class="historia-foto">
+        <img src="assets/images/embedded-a14295e8efda9f40.webp" width="880" height="1184" alt="Helena Martins, criadora do Protocolo Adeus Cândida 30D" loading="lazy" decoding="async">
+      </div>
+      <div class="historia-conteudo">
+        <h2 id="criadora-titulo" class="dobra-titulo">Helena Martins criadora do <span class="historia-produto">Protocolo Adeus Cândida 30D</span></h2>
+        <p>Os métodos que ensino no <strong>Protocolo Adeus Cândida 30D</strong> foram validados na prática. Já
+          transformaram a vida de <strong>mais de 3 mil mulheres em mais de 10 países</strong> — mulheres que hoje vivem
+          livres do corrimento, da coceira, do mau cheiro e da vergonha causados pela candidíase de repetição.<br><br>Me
+          chamo Helena Martins, e por trás desse jaleco existe <strong>uma mulher que já sentiu na pele o que você
+            sente</strong>. Eu sei como é difícil...<br><br>Mas eu também sei que é possível mudar.<br><br>E agora,
+          quero estender a mão para ajudar você a <strong>retomar sua vida íntima com leveza, sem culpa, sem
+            constrangimento, e com a autoestima restaurada.</strong><br><br>Você merece se sentir limpa, confiante,
+          segura...<br>Merece se olhar no espelho com orgulho e se reconectar com seu corpo, sua feminilidade e sua
+          liberdade.<br><br>E eu estou aqui para te guiar nesse caminho.</p>
+        <div class="historia-acao"><a class="btn historia-botao btn-pulse" href="https://pay.cakto.com.br/xfgw763_1338538"><span>QUERO MEU PROTOCOLO AGORA MESMO!</span></a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GARANTIA — modelo original da v1 -->
+  <section class="garantia-v1" id="garantia" aria-labelledby="garantia-titulo">
+    <div class="container">
+      <img src="assets/images/embedded-76ce04bdac952f37.webp" width="568" height="568" alt="Selo de garantia de 7 dias" loading="lazy" decoding="async">
+      <h2 id="garantia-titulo" class="dobra-titulo">100% de garantia ou seu dinheiro de volta<br></h2>
+      <p>Se você não gostar do curso em até 7 dias, devolvemos seu dinheiro sem perguntas.</p>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="depoimentos" id="depoimentos">
+    <div class="container">
+      <div class="section-title">
+        <h2 class="dobra-titulo">O que dizem as mulheres que já aplicaram</h2>
+      </div>
+      <div class="social-comments">
+        <article class="social-comment">
+          <img class="social-avatar" src="assets/images/embedded-38393c6e9bb11c1c.webp" alt="anabelle joarez" width="48" height="48" loading="lazy" decoding="async">
+          <div class="social-content">
+            <div class="social-name">anabelle joarez</div>
+            <p class="social-text">Eu tava a dois meses com candidise direto, ja usei clotrimazol tomei flucomazol e só
+              aliviava uma semana e voltava tudo dinovo eu tinha tanta vergonha, a unica coisa que funcionou foi esse
+              protocolo, eu fiz certinho já tava sem esperança mas funcionou, não tenho mais candidiase 🙏</p>
+            <div class="social-meta"><span>Curtir</span><span>·</span><span>Responder</span><span>·</span><span class="social-likes"><img src="data:image/svg+xml,&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;48&quot; height=&quot;48&quot;&gt;&lt;rect fill-opacity=&quot;0&quot;/&gt;&lt;/svg&gt;" alt="Curtidas" width="14" height="14" loading="lazy">13</span><span>·</span><time>1 h</time></div>
+          </div>
+        </article>
+        <div class="social-replies">
+          <article class="social-comment social-reply">
+            <img class="social-avatar" src="assets/images/embedded-a30709af5837d5ab.webp" alt="aline mendes" width="36" height="36" loading="lazy" decoding="async">
+            <div class="social-content">
+              <div class="social-name">aline mendes</div>
+              <p class="social-text">eu tambm foi a unica que funcionou</p>
+              <div class="social-meta"><span>Curtir</span><span>·</span><span>Responder</span><span>·</span><span class="social-likes"><img src="data:image/svg+xml,&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;48&quot; height=&quot;48&quot;&gt;&lt;rect fill-opacity=&quot;0&quot;/&gt;&lt;/svg&gt;" alt="Curtidas" width="14" height="14" loading="lazy">15</span><span>·</span><time>1 h</time></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ — perguntas da v1; respostas mantidas da v2, pois a captura da v1 não as contém. -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-title">
+        <h2 class="dobra-titulo">Perguntas frequentes</h2>
+      </div>
+      <details>
+        <summary>Posso acessar o protocolo em qualquer dispositivo?</summary>
+        <p>Sim. Você recebe o acesso digital e pode abrir no celular, tablet ou computador.</p>
+      </details>
+      <details>
+        <summary>É difícil seguir o protocolo?</summary>
+        <p>Não. Foi criado para ser simples e encaixar na rotina. Os ingredientes são de fácil acesso e o passo a passo
+          é bem explicado.</p>
+      </details>
+      <details>
+        <summary>Em quanto tempo vejo resultados?</summary>
+        <p>Muitas mulheres relatam alívio já nas primeiras semanas. Os resultados variam de pessoa para pessoa.</p>
+      </details>
+      <details>
+        <summary>Por onde ou receber o acesso ao protocolo?</summary>
+        <p>Após a confirmação do pagamento, você recebe o acesso por e-mail.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section style="background: white; text-align: center; padding: 50px 20px;" id="cta-final">
+    <div class="container">
+      <h2 style="margin-bottom: 16px;" class="dobra-titulo">Você já sofreu demais.</h2>
+      <p style="margin-bottom: 28px; color: var(--texto-suave);">Agora é a hora de quebrar esse ciclo.</p>
+      <a href="#oferta" class="btn btn-pulse">QUERO MEU PROTOCOLO AGORA MESMO</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>© Protocolo Adeus Cândida 30D — Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const carousel = document.querySelector('.whatsapp-carousel');
+      if (!carousel) return;
+      const track = carousel.querySelector('.whatsapp-slides');
+      const slides = [...track.children];
+      const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+      // A complete copy on each side keeps both directions seamless.
+      const copySlides = () => slides.map(slide => {
+        const copy = slide.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        copy.inert = true;
+        return copy;
+      });
+      track.prepend(...copySlides());
+      track.append(...copySlides());
+      const slideStep = () => slides[1].getBoundingClientRect().left - slides[0].getBoundingClientRect().left;
+      let width = slideStep();
+      let cycle = width * slides.length;
+      track.scrollLeft = cycle;
+      let lastTime = 0;
+      let remainder = 0;
+      let settleTimer;
+      let visible = !('IntersectionObserver' in window);
+
+      const normalize = () => {
+        if (!cycle) return;
+        const offset = track.scrollLeft;
+        if (offset < cycle || offset >= cycle * 2) {
+          track.scrollLeft = cycle + ((offset - cycle) % cycle + cycle) % cycle;
+        }
+      };
+      track.addEventListener('scroll', () => {
+        clearTimeout(settleTimer);
+        settleTimer = setTimeout(normalize, 180);
+      }, { passive: true });
+      new ResizeObserver(() => {
+        const progress = width ? track.scrollLeft / width : slides.length;
+        width = slideStep();
+        cycle = width * slides.length;
+        track.scrollLeft = progress * width;
+        normalize();
+      }).observe(track);
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(entries => {
+          visible = entries[0].isIntersecting;
+        }).observe(carousel);
+      }
+      const animate = now => {
+        const elapsed = lastTime ? Math.min(now - lastTime, 50) : 0;
+        lastTime = now;
+        if (visible && !document.hidden && !motion.matches && cycle) {
+          // Keep fractional pixels so the speed stays consistent at any refresh rate.
+          remainder += elapsed * 132 / 1000;
+          const pixels = Math.floor(remainder);
+          if (pixels) {
+            remainder -= pixels;
+            track.scrollLeft += pixels;
+            normalize();
+          }
+        } else {
+          remainder = 0;
+        }
+        requestAnimationFrame(animate);
+      };
+      requestAnimationFrame(animate);
+    })();
+  </script>
+
+  <script>(()=>{const timer=document.querySelector(".checkout-contagem");if(!timer)return;const fields=timer.querySelectorAll("span");const storageKey="candida-v2-checkout-deadline";const duration=(8*3600+14*60+53)*1e3;let deadline=Date.now()+duration;try{const saved=localStorage.getItem(storageKey);if(saved!==null&&Number.isFinite(Number(saved))&&Number(saved)>0){deadline=Number(saved)}else{localStorage.setItem(storageKey,String(deadline))}}catch{}let interval;const update=()=>{const remaining=Math.max(0,Math.ceil((deadline-Date.now())/1e3));const values=[Math.floor(remaining/3600),Math.floor(remaining/60)%60,remaining%60];fields.forEach((field,index)=>{field.textContent=String(values[index]).padStart(2,"0")});if(remaining===0)clearInterval(interval)};update();if(deadline>Date.now())interval=setInterval(update,1e3);document.addEventListener("visibilitychange",update)})();</script>
+  <dialog id="exit-coupon" class="exit-coupon" aria-label="Seu cupom especial">
+    <button class="exit-coupon-close" type="button" aria-label="Fechar cupom">×</button>
+    <iframe title="Raspadinha de desconto"></iframe>
+  </dialog>
+  <script src="exit-popup.js?v=20261205-perf-checkout"></script>
+  <script src="checkout-touch.js?v=20261205-perf-checkout"></script>
+</body>
+
+</html>

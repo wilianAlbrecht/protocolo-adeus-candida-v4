@@ -1,0 +1,17 @@
+{
+  "results": [
+    "50 → 75 → encerrado na aba; reload preserva; fechar aba e entrar novamente reinicia em 50% e limpa marca persistente antiga",
+    "Reload após 50% avança para 75%, sem repetir 50%",
+    "Checkout principal → retorno 50% → checkout 50% → retorno 75%; novo checkout não repete oferta",
+    "Após receber 50%, voltar do checkout principal avança para 75%",
+    "localStorage bloqueado: sessionStorage preserva progresso ao recarregar",
+    "Armazenamentos bloqueados: histórico preserva progresso ao recarregar",
+    "Mobile: Voltar abre 50%, depois 75%, depois sai; revisita não cria nova barreira"
+  ],
+  "errors": [],
+  "file": "exit-popup.js",
+  "sha256": "a50321bb6d40ed176d9004e8d5b1b0ec1775933bd925303c95223343267f9d6e",
+  "bytes": 7470,
+  "storage": "sessionStorage; histórico como alternativa; marca localStorage antiga removida",
+  "rule": "50 → 75 → encerrado na mesma aba; fechar a aba e entrar novamente reinicia em 50%; recarga e retorno do checkout preservam o progresso"
+}
