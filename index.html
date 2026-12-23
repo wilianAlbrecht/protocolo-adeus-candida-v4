@@ -674,6 +674,26 @@ e.head.appendChild(js)})(window,document,'trk','https://track.acesso-premium.onl
       let remainder = 0;
       let settleTimer;
       let visible = !('IntersectionObserver' in window);
+      let hovered = false;
+      const activeTouches = new Set();
+      carousel.addEventListener('pointerenter', event => {
+        if (event.pointerType === 'mouse') hovered = true;
+      }, { passive: true });
+      carousel.addEventListener('pointerleave', event => {
+        if (event.pointerType === 'mouse') hovered = false;
+      }, { passive: true });
+      carousel.addEventListener('touchstart', event => {
+        for (const touch of event.changedTouches) activeTouches.add(touch.identifier);
+      }, { passive: true });
+      const releaseTouches = event => {
+        for (const touch of event.changedTouches) activeTouches.delete(touch.identifier);
+      };
+      window.addEventListener('touchend', releaseTouches, { passive: true });
+      window.addEventListener('touchcancel', releaseTouches, { passive: true });
+      window.addEventListener('blur', () => {
+        hovered = false;
+        activeTouches.clear();
+      });
 
       const normalize = () => {
         if (!cycle) return;
@@ -701,7 +721,7 @@ e.head.appendChild(js)})(window,document,'trk','https://track.acesso-premium.onl
       const animate = now => {
         const elapsed = lastTime ? Math.min(now - lastTime, 50) : 0;
         lastTime = now;
-        if (visible && !document.hidden && !motion.matches && cycle) {
+        if (visible && !hovered && activeTouches.size === 0 && !document.hidden && !motion.matches && cycle) {
           // Keep fractional pixels so the speed stays consistent at any refresh rate.
           remainder += elapsed * 66 / 1000;
           const pixels = Math.floor(remainder);
