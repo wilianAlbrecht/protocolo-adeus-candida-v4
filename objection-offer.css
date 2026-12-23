@@ -1,0 +1,29 @@
+.objection-question,.objection-answer{width:100%;display:flex;flex-direction:column;align-items:center;gap:clamp(12px,2vh,20px)}
+.objection-question[hidden],.objection-answer[hidden],.objection-explanation[hidden]{display:none}
+.objection-question h1,.objection-answer h1{outline:none}
+.objection-options{display:grid;gap:12px;width:100%;max-width:390px;margin-top:8px}
+.objection-options button{width:100%;padding:18px 20px;border:1px solid #ffffff38;border-radius:13px;background:#604e45;color:#fffdf8;font:500 17px/1.4 Arial,sans-serif;text-align:left;cursor:pointer;touch-action:manipulation;transition:background .15s,border-color .15s}
+.objection-options button:hover{background:#756055;border-color:#ffffff80}
+.objection-options button:focus-visible{outline:2px solid #fffdf8;outline-offset:3px}
+.objection-answer .scratch-prompt{max-width:390px}
+.objection-answer .intro{max-width:410px}
+@media(max-height:560px){.objection-options{gap:10px}.objection-options button{padding:14px 16px;font-size:16px}.objection-answer{gap:10px}}
+/* The third dialog follows its content instead of filling an 800px panel. */
+.objection-page .scratch-content{gap:0}
+.objection-page main{padding:18px 20px}
+.objection-page h1,.popup-mode .objection-page h1{font-size:24px;line-height:1.2;max-width:360px}
+.objection-question,.objection-answer{gap:16px}
+.objection-page .intro{font-size:15px;line-height:1.45}
+.objection-options{gap:10px;margin-top:4px}
+.objection-options button{padding:14px 16px;font-size:16px;border-radius:11px}
+.objection-answer .scratch-prompt{font-size:18px;line-height:1.35}
+.objection-answer .coupon{width:min(260px,100%)}
+.objection-answer .top{height:190px}
+.objection-answer .code-box{min-height:54px}
+.objection-answer .code-label{font-size:14px}
+.objection-answer .code{font-size:18px}
+.objection-answer .apply-coupon{width:min(260px,100%);font-size:16px;padding:13px 16px}
+@media(max-width:360px){.objection-page main{padding:14px 16px}.objection-page h1,.popup-mode .objection-page h1{font-size:22px}.objection-question,.objection-answer{gap:12px}}
+
+/* Preserve the canvas proportions on the final scratch card. */
+.objection-answer .top{height:auto;aspect-ratio:284 / 258}

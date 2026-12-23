@@ -1,0 +1,24 @@
+body{background:#fff;color:#30271f;font-family:Arial,sans-serif}
+main{gap:20px;padding:28px 24px}
+h1{color:#30271f;font-size:clamp(25px,6vw,34px);animation:none;letter-spacing:-.8px}
+.intro{max-width:340px;margin:-6px 0 2px;text-align:center;color:#766c63;font-size:16px;line-height:1.5}
+.scratch-prompt{max-width:340px;margin:0;text-align:center;color:#30271f;font-size:18px;font-weight:700;line-height:1.35}
+.divider::before,.divider::after{background:#fff}
+.apply-coupon{background:#604e45;color:#fffdf8;animation:none;font-size:17px;line-height:1.35}
+.apply-coupon:hover{background:#493a32}
+.apply-coupon:focus-visible{outline-color:#604e45}
+.auto-apply{max-width:300px;margin:0;color:#766c63;font-size:14px;line-height:1.45;text-align:center}
+.auto-apply[hidden]{display:none}
+.popup-mode main{overflow-y:auto;gap:16px}
+.popup-mode .intro{font-size:15px}
+.popup-mode .top{height:min(258px,35svh)}
+.extra-discount{max-width:400px;width:100%;text-align:center}
+.extra-discount .eyebrow{margin:0;color:#766c63;font-size:14px}
+.extra-discount h1{margin:12px 0 16px}
+.discount-upgrade{display:flex;justify-content:center;align-items:center;gap:20px;margin:26px 0;padding:28px 12px;border-radius:18px;background:#f7f3ef}
+.discount-upgrade s{color:#97897d;font-size:25px}
+.discount-upgrade strong{color:#604e45;font-size:52px;line-height:1}
+.extra-discount p{font-size:16px;line-height:1.55;color:#766c63}
+.extra-discount .apply-coupon{width:100%;margin-top:24px}
+.extra-discount .note{font-size:13px}
+@media(max-height:580px){.popup-mode main{gap:10px}.popup-mode h1{font-size:23px}.popup-mode .intro{font-size:13px}.popup-mode .top{height:30svh}.popup-mode .auto-apply{font-size:12px}.discount-upgrade{padding:18px 12px;margin:18px 0}}

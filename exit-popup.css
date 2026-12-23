@@ -1,1 +1,10 @@
 html.coupon-scroll-locked{overflow:hidden;overscroll-behavior:none}.exit-coupon{position:fixed;inset:0;margin:auto;width:min(500px, calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);padding:42px 0 0;border:1px solid #ffffff24;border-radius:20px;background:#141111;box-shadow:0 28px 100px #0009;overflow:hidden;overscroll-behavior:none;touch-action:manipulation}.exit-coupon::backdrop{background:#000b;backdrop-filter:blur(5px)}.exit-coupon iframe{display:block;width:100%;height:min(650px, calc(100dvh - 90px));border:0;background:#141111}.exit-coupon-close{position:absolute;top:6px;right:8px;width:36px;height:36px;border:0;border-radius:50%;background:#ffffff12;color:white;cursor:pointer;font:28px/1 Arial, sans-serif}.exit-coupon-close:hover{background:#ffffff28}.exit-coupon-close:focus-visible{outline:2px solid white;outline-offset:2px}.exit-coupon-close{touch-action:manipulation}
+
+.exit-coupon,.exit-coupon iframe{background:#fff}.exit-coupon-close{background:#f3f0ed;color:#30271f}.exit-coupon-close:hover{background:#e8e2dc}.exit-coupon-close:focus-visible{outline-color:#604e45}
+
+.exit-coupon.scratch-offer,.exit-coupon.scratch-offer iframe{background:#141111}.exit-coupon.scratch-offer .exit-coupon-close{background:#ffffff12;color:white}.exit-coupon.scratch-offer .exit-coupon-close:hover{background:#ffffff28}.exit-coupon.scratch-offer .exit-coupon-close:focus-visible{outline-color:white}
+
+.exit-coupon{box-sizing:border-box;width:min(500px,calc(100vw - 16px));height:min(800px,calc(100dvh - 16px));max-height:calc(100dvh - 16px)}
+.exit-coupon iframe{height:100%}
+
+.exit-coupon.objection-popup{width:min(440px,calc(100vw - 24px));height:min(480px,calc(100dvh - 24px));max-height:calc(100dvh - 24px)}

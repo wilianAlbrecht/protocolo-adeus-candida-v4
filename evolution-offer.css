@@ -1,0 +1,50 @@
+body{background:#fffcf5}
+main,.popup-mode main{width:100%;height:100dvh;min-height:0;padding:20px;overflow:hidden}
+.evolution-offer{flex-shrink:0;transform-origin:center center;max-width:400px}
+.evolution-offer .eyebrow{color:#8f7766;font-size:15px;font-weight:700}
+.evolution-offer h1{margin:10px 0 14px;font-size:clamp(25px,6vw,32px);line-height:1.1;font-weight:600;letter-spacing:-.8px}
+.evolution-offer .evolution-intro{margin:0 0 22px;font-size:16px;line-height:1.5;color:#695c52}
+.evolution-chart{margin:0;padding:18px 16px 14px;background:#f7f3eb;border:1px solid #e8e1d6;border-radius:20px;text-align:left}
+.chart-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;color:#695c52}
+.chart-tag{border-radius:20px;padding:4px 8px;background:#eae5d9;font-size:10px}
+.evolution-chart svg{display:block;width:100%;height:auto;margin:10px 0 0;overflow:visible}
+.chart-grid path{stroke:#dfd8cd;stroke-width:1;fill:none}
+.chart-week-highlight{stroke:#b8b094;stroke-width:1;stroke-dasharray:3 5;fill:none}
+.chart-reveal{animation:chart-unveil 2.4s ease-out both}
+.chart-curve{stroke-dasharray:1;stroke-dashoffset:1;animation:curve-draw 2.4s ease-out forwards}
+.chart-points circle{opacity:0;animation:point-appear .4s ease-out var(--point-delay) forwards}
+.chart-callout{opacity:0;animation:point-appear .5s ease-out 1.5s forwards}
+.chart-callout rect{fill:#604e45}
+.chart-callout text{fill:#fffdf8;font:12px Arial,sans-serif}
+.chart-axis{fill:#766c63;font:12px Arial,sans-serif}
+.evolution-chart figcaption{font-size:11px;line-height:1.4;color:#827569;margin-top:9px}
+.evolution-offer .evolution-discount{font-size:16px;line-height:1.45;margin:22px 0 0;color:#695c52}
+.evolution-offer .evolution-discount strong{color:#493a32}
+.evolution-offer .apply-coupon{margin-top:18px;padding:16px 18px}
+.evolution-offer .note{margin:10px 0 0;font-size:12px}
+@keyframes chart-unveil{from{width:0}to{width:340px}}
+@keyframes curve-draw{to{stroke-dashoffset:0}}
+@keyframes point-appear{to{opacity:1}}
+@media(max-height:580px){.evolution-offer .evolution-intro{margin-bottom:14px}.evolution-offer h1{font-size:25px}.evolution-chart{padding:12px}.evolution-offer .evolution-discount{margin-top:14px}.evolution-offer .apply-coupon{margin-top:12px}}
+@media(prefers-reduced-motion:reduce){.chart-reveal,.chart-curve,.chart-points circle,.chart-callout{animation:none}.chart-curve{stroke-dashoffset:0}.chart-points circle,.chart-callout{opacity:1}}
+/* Match the original redirect palette and keep the same 50% coupon. */
+body{background:#141111;color:#fffdf8}
+.evolution-offer .eyebrow{color:#d6cbc2}
+.evolution-offer h1{color:#ff3b3b}
+.evolution-offer .evolution-intro,.evolution-offer .evolution-discount{color:#fffdf8}
+.evolution-chart{background:#604e45;border-color:#ffffff24}
+.chart-heading,.chart-axis{color:#fffdf8;fill:#fffdf8}
+.chart-tag{background:#ffffff16;color:#fffdf8}
+.chart-grid path{stroke:#ffffff24}
+.chart-week-highlight{stroke:#e7d3b0}
+.chart-start-line{stroke:#fffdf8;stroke-width:1.5;stroke-dasharray:4 4;fill:none}
+.chart-start-marker rect,.chart-start-arrow{fill:#fffdf8}
+.chart-start-marker text{fill:#493a32;font:700 12px Arial,sans-serif}
+.evolution-chart figcaption{color:#e2d8d0}
+.chart-callout rect{fill:#fffdf8}
+.chart-callout text{fill:#493a32}
+.evolution-offer .evolution-discount strong{color:#fffdf8}
+.evolution-offer .note{color:#d6cbc2}
+.evolution-offer .apply-coupon{background:#32df74;color:#082a15}
+.evolution-offer .apply-coupon:hover{background:#63ff97}
+.evolution-offer .apply-coupon:focus-visible{outline-color:#fffdf8}

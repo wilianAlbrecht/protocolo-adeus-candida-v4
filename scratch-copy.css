@@ -1,0 +1,23 @@
+/* Preserve the original ticket, fitting the complete content to the viewport. */
+main,.popup-mode main{height:100dvh;min-height:0;width:100%;padding:16px;overflow:hidden;gap:0;justify-content:center}
+.scratch-content{display:flex;flex-direction:column;align-items:center;gap:clamp(10px,2vh,20px);width:100%;flex-shrink:0;transform-origin:center center}
+h1,.popup-mode h1{animation:none;font-size:clamp(21px,5.4vw,28px);max-width:440px}
+.intro,.scratch-prompt,.auto-apply{max-width:420px;margin:0;color:#fffdf8;text-align:center;line-height:1.4}
+.intro{font-size:clamp(14px,3.8vw,17px)}
+.scratch-prompt{max-width:95%;font-size:clamp(18px,4.8vw,22px);font-weight:700;color:#ff3b3b;animation:headline-pulse 1.2s ease-in-out infinite}
+.auto-apply{font-size:14px;color:#d6cbc2}
+.auto-apply[hidden],.popup-mode .apply-coupon[hidden]{display:none}
+.coupon{flex-shrink:0}
+.top,.popup-mode .top{height:clamp(170px,30vh,258px)}
+.apply-coupon,.popup-mode .apply-coupon{padding:13px 20px;font-size:18px;flex-shrink:0}
+@media(max-height:560px){.scratch-content{gap:10px}h1,.popup-mode h1{font-size:21px}.intro{font-size:14px}.scratch-prompt{font-size:18px}.top,.popup-mode .top{height:170px}.code-box{min-height:54px}.description{margin-top:8px;font-size:17px}.discount{font-size:70px}.label{font-size:28px}}
+@media(prefers-reduced-motion:reduce){.scratch-prompt{animation:none}}
+/* Keep the revealed discount and description inside shorter tickets. */
+.top,.popup-mode .top{container-type:size}
+.top .discount{font-size:clamp(54px,32cqh,90px)}
+.top .discount span{font-size:clamp(30px,19cqh,49px)}
+.top .label{font-size:clamp(22px,14cqh,35px)}
+.top .description{font-size:clamp(14px,8cqh,20px);margin-top:8px}
+
+/* Keep the first scratch surface in the same proportions as its canvas. */
+.first-scratch .top{height:auto;aspect-ratio:284 / 258}
