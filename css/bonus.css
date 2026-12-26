@@ -1,0 +1,70 @@
+    .bonus-protocolo {
+      background: #fff;
+      padding: 56px 0;
+      border-top: 1px solid #f1d7e2
+    }
+
+    .bonus-protocolo .section-title {
+      width: 100%;
+      max-width: 680px;
+      margin: 0 auto 40px;
+      text-align: center
+    }
+
+    .bonus-lista {
+      display: grid;
+      gap: 18px;
+      list-style: none;
+      margin: 0;
+      padding: 0
+    }
+
+    .bonus-card {
+      padding: 26px;
+      border: 1px solid #bbdfc8;
+      border-radius: 18px;
+      background: linear-gradient(120deg, #edf9f0, #f7fcf8);
+      box-shadow: 0 10px 30px rgba(21, 128, 61, .08)
+    }
+
+    .bonus-numero {
+      display: block;
+      margin-bottom: 5px;
+      color: #15803d;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase
+    }
+
+    .bonus-card h3 {
+      margin: 0 0 8px;
+      color: #14532d;
+      font-size: 22px;
+      line-height: 1.25
+    }
+
+    .bonus-card p {
+      margin: 0;
+      color: #365342;
+      font-size: 16px;
+      line-height: 1.6
+    }
+
+    @media(max-width:600px) {
+      .bonus-protocolo {
+        padding: 42px 0
+      }
+
+      .bonus-card {
+        padding: 20px 16px
+      }
+
+      .bonus-card h3 {
+        font-size: 20px
+      }
+
+      .bonus-card p {
+        font-size: 15px
+      }
+    }
